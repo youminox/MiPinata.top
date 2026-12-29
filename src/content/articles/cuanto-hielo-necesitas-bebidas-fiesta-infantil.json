@@ -1,0 +1,168 @@
+{
+  "id": 286,
+  "slug": "cuanto-hielo-necesitas-bebidas-fiesta-infantil",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vajillas-desechables-manteles-candy-bar",
+  "title": "Cuánto Hielo y Agua Calcular en Fiestas de Verano e Interior",
+  "metaDescription": "Guía práctica paso a paso sobre cuanto hielo comprar para cumpleanos 30 personas: cantidades reales, trucos seguros por edades, tabla útil y recomendación en ",
+  "primaryKeyword": "cuanto hielo comprar para cumpleanos 30 personas",
+  "secondaryKeywords": [
+    "cuanto hielo comprar",
+    "relaxdays dispensador bebidas",
+    "cumpleanos infantil",
+    "guia paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa sobre cuanto hielo comprar para cumpleanos 30 personas basada en tendencias de búsqueda en español",
+  "amazonBrandsModels": [
+    "Relaxdays Dispensador Bebidas"
+  ],
+  "partySpecBadge": {
+    "recommendedAges": "Todas las edades (invitados + familias)",
+    "capacityOrPieces": "30 personas: 8–10 kg de hielo y 25–30 L de bebida",
+    "materialOrFormat": "Dispensador con grifo + nevera rígida para enfriar botellas",
+    "assemblyTime": "20 minutos de preparación previa",
+    "safetyStandard": "Dispensador sin vidrio en altura baja para niños pequeños"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 960,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para un cumpleaños de 30 personas (sumando niños y adultos) necesitas entre 6 kg y 8 kg de hielo en una fiesta de interior y entre 10 kg y 12 kg si es al aire libre en verano, calculando aproximadamente 250–350 gramos por asistente entre vasos y enfriamiento de bebidas. En cuanto a líquidos, prepara alrededor de 0,8 a 1 litro por persona (24 a 30 litros en total), priorizando agua fresca en dispensadores con grifo para evitar botellas abiertas a medias.",
+  "products": [
+    {
+      "name": "Relaxdays Dispensador Bebidas",
+      "badge": "Solución limpia",
+      "bestFor": "Servir agua saborizada o limonada fría sin decenas de botellas de plástico",
+      "category": "Dispensador de bebidas con grifo",
+      "capacitySpec": "Capacidad de 4 a 8 litros con soporte elevado",
+      "ageSpec": "Uso familiar bajo supervisión",
+      "priceRange": "19 € – 29 €",
+      "keySpecs": [
+        "Grifo dosificador frontal fácil de accionar sin levantar peso",
+        "Boca ancha superior para introducir cubitos de hielo y rodajas de fruta",
+        "Disponible en vidrio grueso o acrílico resistente según entorno"
+      ],
+      "pros": [
+        "Reduce drásticamente el desperdicio de vasos y botellines a medio beber",
+        "Mantiene la mesa ordenada y decorativa"
+      ],
+      "cons": [
+        "Si es de vidrio, colócalo en una zona estable lejos de carreras infantiles"
+      ],
+      "analysis": "En fiestas con 15 niños corriendo es habitual encontrar veinte botellines de agua con dos tragos cada uno olvidados por el jardín. Un dispensador con grifo como el de Relaxdays permite que cada niño se sirva medio vaso de agua fría o limonada cuando tiene sed, aprovechando el hielo mucho mejor y manteniendo la mesa limpia.",
+      "queryES": "Relaxdays Dispensador Bebidas Grifo",
+      "queryUS": "Relaxdays Beverage Dispenser Tap"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-rapida-hielo-por-persona",
+      "heading": "La fórmula exacta para no quedarte corto de hielo ni tirar bolsas enteras",
+      "level": 2,
+      "paragraphs": [
+        "Calcular el hielo 'a ojo' suele acabar en uno de dos extremos: o te sobran tres bolsas derritiéndose en el fregadero o te quedas sin cubitos antes de que lleguen los adultos. La regla práctica distingue entre hielo para vasos y hielo para enfriar envases.",
+        "Si las bebidas ya salen frías de la nevera de casa, calcula 250 gramos de hielo por persona (unos 7,5 kg para 30 asistentes, es decir, 4 bolsas estándar de 2 kg). Si además tienes que enfriar latas y botellas del tiempo dentro de un barreño o nevera portátil en el parque, suma otros 3 a 4 kg adicionales."
+      ]
+    },
+    {
+      "id": "tabla-hielo-y-bebida-30-personas",
+      "heading": "Tabla de hielo y bebida para 15, 30 y 45 invitados (interior vs verano)",
+      "level": 2,
+      "paragraphs": [
+        "La temperatura ambiente cambia por completo el consumo de agua entre los niños que corren sin parar. Usa esta tabla para ajustar tu lista de la compra:"
+      ],
+      "table": {
+        "caption": "Cálculo de hielo y litros de bebida para fiestas de 3 horas",
+        "headers": [
+          "Asistentes totales",
+          "Hielo (interior)",
+          "Hielo (verano exterior)",
+          "Bebida total recomendada"
+        ],
+        "rows": [
+          [
+            "15 personas",
+            "3 a 4 kg (2 bolsas)",
+            "5 a 6 kg (3 bolsas)",
+            "12 a 15 litros"
+          ],
+          [
+            "30 personas",
+            "6 a 8 kg (3–4 bolsas)",
+            "10 a 12 kg (5–6 bolsas)",
+            "24 a 30 litros"
+          ],
+          [
+            "45 personas",
+            "9 a 12 kg (5–6 bolsas)",
+            "14 a 16 kg (7–8 bolsas)",
+            "36 a 45 litros"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-repartir-agua-zumos-adultos",
+      "heading": "Cómo repartir los litros entre agua, zumos y bebidas de adultos",
+      "level": 2,
+      "paragraphs": [
+        "En un cumpleaños de 30 personas suele haber unos 14–16 niños y unos 14–16 adultos acompañantes. Los niños pequeños beben sobre todo agua cuando están jugando al sol y un zumo o batido pequeño durante la merienda; los adultos consumen más refrescos o cerveza sin alcohol mientras charlan.",
+        "Para 30 personas, una distribución equilibrada es: 12 litros de agua (en garrafas para dispensador o botellines pequeños), 6 litros de zumos individuales o limonada casera, y 8 a 10 litros de refrescos variados para adultos."
+      ],
+      "bullets": [
+        "Los niños menores de 6 años no suelen tomar hielo en el vaso por comodidad; reserva el hielo para jarras grandes y bebidas de mayores.",
+        "Escribe el nombre de cada niño en su vaso con un rotulador permanente para evitar que cojan un vaso nuevo cada vez que tienen sed."
+      ]
+    },
+    {
+      "id": "truco-enfriar-rapido-sin-aguarse",
+      "heading": "Trucos para que el hielo dure 4 horas y no agüe la limonada",
+      "level": 2,
+      "paragraphs": [
+        "Si metes cubitos pequeños directamente dentro de un dispensador de limonada o zumo al sol, en 40 minutos el hielo se habrá derretido y la bebida sabrá aguada.",
+        "El truco más eficaz es congelar el día anterior un par de botellas pequeñas de agua llenas al 80 % (o usar cubitos XXL de silicona) e introducirlas en el dispensador: enfrían durante horas sin soltar agua. Para el barreño de latas y botellines, cubre el fondo con hielo, añade un vaso de agua fría y un puñado de sal gorda; el contacto líquido-sal baja la temperatura en menos de 10 minutos."
+      ],
+      "callout": {
+        "label": "Conservación en parque",
+        "text": "Deja las bolsas de hielo de reserva dentro de una nevera portátil cerrada a la sombra y ve sacando solo lo que necesites cada hora."
+      }
+    },
+    {
+      "id": "errores-frecuentes-con-bebidas",
+      "heading": "Errores típicos al preparar la barra de bebidas",
+      "level": 2,
+      "paragraphs": [
+        "Evita colocar las bebidas justo al lado de los platos de sándwiches o de la tarta si hay niños pequeños sirviéndose solos: un vaso volcado empapa el mantel y estropea la comida cercana. Sitúa siempre la estación de hidratación en una esquina extrema o en una mesita auxiliar estable con servilletas absorbentes a mano."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas bolsas de hielo de supermercado son 8 kg?",
+      "answer": "Las bolsas estándar de supermercado o gasolinera suelen pesar 2 kg cada una, por lo que 8 kg equivalen a 4 bolsas completas."
+    },
+    {
+      "question": "¿Es mejor comprar hielo en cubitos huecos o macizos?",
+      "answer": "El hielo macizo (tipo disco o cubo compacto) tarda casi el doble en derretirse que el hielo hueco fino, por lo que rinde mucho más en fiestas de verano."
+    },
+    {
+      "question": "¿Cuánto antes compro el hielo si no cabe en mi congelador?",
+      "answer": "Cómpralo el mismo día 1 o 2 horas antes de la fiesta y transpórtalo en bolsa isotérmica o nevera rígida para que llegue entero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vajillas-desechables-cumpleanos-infantil",
+    "mejores-manteles-soportes-mesa-dulce-candy-bar",
+    "ginger-ray-vajilla-eco-plastic-free-pastel",
+    "wilton-soporte-cupcakes-3-pisos-candy-bar",
+    "mejores-maquinas-burbujas-algodon-palomitas-fiestas"
+  ]
+}

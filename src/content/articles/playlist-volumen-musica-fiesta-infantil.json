@@ -1,0 +1,175 @@
+{
+  "id": 320,
+  "slug": "playlist-volumen-musica-fiesta-infantil",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-animacion-maquinas-fiesta",
+  "title": "Cómo Armar la Playlist por Momentos (Llegada, Juegos y Piñata)",
+  "metaDescription": "Guía práctica paso a paso sobre como elegir musica cumpleanos infantil: cantidades reales, trucos seguros por edades, tabla útil y recomendación en Amazon.",
+  "primaryKeyword": "como elegir musica cumpleanos infantil",
+  "secondaryKeywords": [
+    "como elegir musica",
+    "bonaok micrófono karaoke",
+    "cumpleanos infantil",
+    "guia paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa sobre como elegir musica cumpleanos infantil basada en tendencias de búsqueda en español",
+  "amazonBrandsModels": [
+    "Bonaok Micrófono Karaoke"
+  ],
+  "partySpecBadge": {
+    "recommendedAges": "3 a 11 años",
+    "capacityOrPieces": "Playlist de 2,5 a 3 horas en 4 bloques",
+    "materialOrFormat": "Altavoz bluetooth o micrófono karaoke + listas sin anuncios",
+    "assemblyTime": "15 minutos de preparación previa",
+    "safetyStandard": "Volumen moderado (< 75 dB en interior) para proteger oídos infantiles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-28",
+  "publishedAt": "2027-04-28",
+  "updatedAt": "2027-04-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para armar la playlist perfecta de un cumpleaños infantil sin anuncios ni silencios incómodos, divídela en 4 bloques de ritmo según el momento: bienvenida suave (20 min a volumen medio-bajo para que los padres hablen), juegos activos y baile (45 min de hits alegres), merienda y tarta (30 min con música instrumental o bandas sonoras de animación + canción de cumpleaños) y clímax de piñata (15 min con ritmo rápido). Mantén el volumen por debajo de 75 dB en interior y descarga la lista sin conexión.",
+  "products": [
+    {
+      "name": "Bonaok Micrófono Karaoke",
+      "badge": "Animación y juegos",
+      "bestFor": "Convertir el bloque de juegos y canto en una actividad estrella para niños de 4 a 11 años",
+      "category": "Micrófono inalámbrico Bluetooth con altavoz",
+      "capacitySpec": "Batería recargable (4–6 horas de uso) + conexión Bluetooth",
+      "ageSpec": "4 a 12 años",
+      "priceRange": "22 € – 32 €",
+      "keySpecs": [
+        "Altavoz integrado + micrófono inalámbrico en una sola pieza portátil",
+        "Botones de control de volumen, eco y cambio de pista en el mango",
+        "Compatible con Spotify, YouTube y cualquier móvil o tablet"
+      ],
+      "pros": [
+        "Sirve tanto para poner música de fondo como para anunciar la piñata o hacer karaoke",
+        "Muy resistente a caídas ligeras y fácil de llevar al parque"
+      ],
+      "cons": [
+        "Si acercan el micro a otro altavoz externo puede acoplarse; mejor usarlo como altavoz propio"
+      ],
+      "analysis": "Un altavoz Bluetooth normal sirve para poner música de fondo, pero cuando llega la hora de los juegos (sillas musicales, estatuas o turno de cantar el cumpleaños feliz), tener un micrófono inalámbrico como el Bonaok transforma la dinámica de la fiesta. Los niños de 5 a 10 años disfrutan muchísimo cantando sus canciones favoritas de películas de animación en turnos cortos de un estribillo, y los padres pueden usarlo para organizar la fila de la piñata sin quedarse afónicos.",
+      "queryES": "Bonaok Microfono Karaoke Bluetooth",
+      "queryUS": "Bonaok Wireless Bluetooth Karaoke Microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-dividir-la-musica-en-4-bloques",
+      "heading": "Por qué no sirve poner la misma lista aleatoria durante 3 horas",
+      "level": 2,
+      "paragraphs": [
+        "Poner una lista genérica de éxitos infantiles en modo aleatorio suele provocar momentos incómodos: suena una canción tranquilísima justo cuando están jugando a las sillas musicales, o salta un tema estridente a todo volumen mientras los padres intentan saludarse al llegar.",
+        "Organizar la música en cuatro listas cortas o en una playlist ordenada por bloques te permite dirigir la energía del grupo sin tener que gritar: subes el ritmo en los juegos, bajas las revoluciones durante la merienda y creas expectación antes de la piñata."
+      ],
+      "table": {
+        "caption": "Estructura de playlist por momentos para un cumpleaños de 2,5 a 3 horas",
+        "headers": [
+          "Bloque de fiesta",
+          "Duración aprox.",
+          "Estilo musical recomendado",
+          "Nivel de volumen"
+        ],
+        "rows": [
+          [
+            "1. Llegada y bienvenida",
+            "20 – 30 min",
+            "Pop alegre suave, bandas sonoras Disney/Pixar",
+            "Bajo-medio (permite conversar)"
+          ],
+          [
+            "2. Juegos activos y baile",
+            "45 – 60 min",
+            "Canciones de baile, pica-pica, hits pop actuales",
+            "Medio-alto (energético)"
+          ],
+          [
+            "3. Merienda y tarta",
+            "30 – 40 min",
+            "Instrumentales alegres + Cumpleaños Feliz listo",
+            "Bajo (calma en la mesa)"
+          ],
+          [
+            "4. Clímax de piñata y cierre",
+            "20 min",
+            "Ritmos rápidos festivos y música de fiesta",
+            "Medio-alto (sin distorsión)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "control-de-volumen-y-vecinos",
+      "heading": "Volumen seguro en casa: cuidar oídos infantiles y evitar quejas de vecinos",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente en fiestas dentro de pisos es subir el altavoz al máximo para tapar el bullicio de los niños. El resultado es el efecto contrario: cuanto más alta está la música, más gritan los niños para escucharse entre ellos, generando un ruido agotador en 20 minutos.",
+        "Mantén el volumen en un rango cómodo (por debajo de 70–75 decibelios en interior, donde puedas hablar con otro adulto a un metro de distancia sin alzar la voz). Coloca el altavoz en una estantería alta, nunca en el suelo ni pegado a la pared medianera del vecino, para reducir vibraciones de graves."
+      ],
+      "bullets": [
+        "Para niños de 2 a 4 años, evita altavoces con graves muy potentes que puedan asustarles.",
+        "En pisos, termina los bloques de música más animada antes de las 21:00 h."
+      ]
+    },
+    {
+      "id": "que-musica-elegir-segun-la-edad",
+      "heading": "Qué canciones funcionan mejor según la edad (3–5 años vs 6–10 años)",
+      "level": 2,
+      "paragraphs": [
+        "Entre los 3 y los 5 años triunfan las canciones con coreografía guiada o gestos sencillos (canciones infantiles clásicas, bandas sonoras de Frozen, Vaiana, Encanto o Cantajuego). Les encanta reconocer la melodía al instante y seguir los movimientos.",
+        "A partir de los 7 años, muchos niños consideran 'de bebés' las canciones puramente preescolares. Para grupos de 7 a 10 años funciona mucho mejor una selección limpia de pop actual bailable, temas de películas de animación recientes (Super Mario, Spider-Verse, Trolls) y clásicos alegres aptos para todos los públicos."
+      ],
+      "callout": {
+        "label": "Revisa las letras",
+        "text": "Si usas listas de pop o reggaetón actual para niños de 7 a 10 años, escucha antes las canciones o elige versiones 'Kids' / 'Clean' para evitar letras inapropiadas."
+      }
+    },
+    {
+      "id": "evitar-anuncios-y-cortes-de-wifi",
+      "heading": "Cómo evitar que salte un anuncio de 30 segundos justo antes de la tarta",
+      "level": 2,
+      "paragraphs": [
+        "Pocas cosas cortan tanto el ambiente como poner 'Cumpleaños Feliz' mientras entras con la tarta encendida y que empiece a sonar un anuncio de coches o seguros porque no tienes suscripción de pago en la app.",
+        "Ten descargados en el móvil al menos 3 o 4 archivos MP3 clave (o una lista offline) con la canción de 'Cumpleaños Feliz', la música de estatuas musicales y el tema de la piñata. Además, activa el modo 'No molestar' en el teléfono conectado al Bluetooth para que no suenen llamadas ni notificaciones de WhatsApp por el altavoz."
+      ]
+    },
+    {
+      "id": "juegos-musicales-que-resuelven-la-tarde",
+      "heading": "3 juegos musicales sin material extra para el bloque central",
+      "level": 2,
+      "paragraphs": [
+        "Con el botón de pausa en la mano puedes dirigir tres juegos que funcionan en cualquier salón o parque: las estatuas musicales (bailan y se congelan al pausar la canción), el baile del periódico o del globo (bailar por parejas sujetando un globo sin que caiga) y el clásico juego de las sillas musicales con cojines en el suelo para evitar golpes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas canciones necesito para cubrir un cumpleaños de 3 horas?",
+      "answer": "Con unas 45 a 55 canciones (alrededor de 2 horas y media de música) tienes más que suficiente, ya que entre llegada, velas y despedida siempre hay ratos de charla."
+    },
+    {
+      "question": "¿Es mejor usar YouTube en la tele o un altavoz Bluetooth?",
+      "answer": "Un altavoz Bluetooth con lista de audio preparada funciona mejor porque evita que los niños se queden hipnotizados mirando la pantalla de la televisión en lugar de jugar."
+    },
+    {
+      "question": "¿Qué hago para que el altavoz no se quede sin batería a mitad de la tarde?",
+      "answer": "Cárgalo al 100 % la noche anterior o mantenlo conectado a un enchufe en una estantería alta si celebras en casa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-burbujas-algodon-palomitas-fiestas",
+    "mejores-kits-pintacaras-manualidades-cumpleanos",
+    "snazaroo-kit-pintacaras-ultimate-party",
+    "gazillion-tornado-maquina-burbujas",
+    "mejores-bolsas-cumpleanos-infantiles-regalos"
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "id": 217,
+  "slug": "como-hacer-sistema-polea-mover-pinata",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pinatas-infantiles-golpear",
+  "title": "Cómo Montar una Polea Sencilla para Subir y Bajar la Piñata",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer polea para subir y bajar pinata: cantidades reales, trucos seguros por edades, tabla útil y recomendación en Amazon.",
+  "primaryKeyword": "como hacer polea para subir y bajar pinata",
+  "secondaryKeywords": [
+    "como hacer polea",
+    "boland cuerda resistente fiesta",
+    "cumpleanos infantil",
+    "guia paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa sobre como hacer polea para subir y bajar pinata basada en tendencias de búsqueda en español",
+  "amazonBrandsModels": [
+    "Boland Cuerda Resistente Fiesta"
+  ],
+  "partySpecBadge": {
+    "recommendedAges": "4 a 14 años",
+    "capacityOrPieces": "Cuerda de 6 a 8 metros + mosquetón/polea simple",
+    "materialOrFormat": "Cuerda trenzada 5–6 mm + punto de anclaje alto",
+    "assemblyTime": "10 minutos de montaje",
+    "safetyStandard": "Adulto operador fuera del radio de golpeo de 3 metros"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para montar una polea sencilla y subir y bajar la piñata durante los turnos necesitas entre 6 y 8 metros de cuerda trenzada de 5–6 mm y una anilla metálica o polea pequeña (o simplemente pasar la cuerda por encima de una rama lisa o barra horizontal). Atando un extremo a la piñata y sujetando el cabo libre desde al menos 3 metros de distancia, un adulto regula la altura exacta según la estatura de cada niño y la balancea suavemente en los turnos mayores.",
+  "products": [
+    {
+      "name": "Boland Cuerda Resistente Fiesta",
+      "badge": "Material imprescindible",
+      "bestFor": "Colgar piñatas de 1,5 a 3 kg con margen largo para operar a distancia segura",
+      "category": "Accesorios de montaje para piñatas",
+      "capacitySpec": "Cuerda larga de nailon/poliéster de alta resistencia",
+      "ageSpec": "Uso por adultos",
+      "priceRange": "6 € – 10 €",
+      "keySpecs": [
+        "Trenzado firme que no se deshilacha con el roce de ramas o vigas",
+        "Longitud holgada para bajar la piñata hasta niños de 4 años o subirla a 2,2 m",
+        "Grosor cómodo para sujetar con la mano sin quemar los dedos",
+        "Reutilizable en todos los cumpleaños y eventos exteriores"
+      ],
+      "pros": [
+        "Permite situarse a más de 3 metros del niño que lleva el palo",
+        "No corta el asa de cartón ni se estira en exceso con el peso"
+      ],
+      "cons": [
+        "Si la pasas por encima de una viga de madera áspera conviene añadir un mosquetón o polea para reducir fricción"
+      ],
+      "analysis": "El fallo más común al intentar mover la piñata es usar un trozo corto de cuerda de 2 metros que obliga al adulto a quedarse pegado al radio de acción del palo. Una cuerda resistente larga como la de Boland permite pasarla por una rama alta o viga y alejarse tres o cuatro metros hacia un lateral seguro, regulando la altura al instante cuando pasa de un niño de 5 años a uno de 11.",
+      "queryES": "Boland Cuerda Resistente Pinata Fiesta",
+      "queryUS": "Heavy Duty Pinata Rope Hanging Cord"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-usar-polea-cambia-la-fiesta",
+      "heading": "Por qué montar un sistema de polea hace la piñata más justa y divertida",
+      "level": 2,
+      "paragraphs": [
+        "Si atas la piñata a una altura fija de 1,50 metros, el niño de 4 años no llega ni levantando el palo por encima de la cabeza, mientras que el hermano de 11 años la parte de un golpe seco al primer turno.",
+        "Con una polea simple adaptas la altura en dos segundos al tamaño de cada participante y puedes darle un suave balanceo lateral a los mayores para que la ronda dure hasta que todos hayan participado."
+      ]
+    },
+    {
+      "id": "dos-formas-montar-polea-en-10-minutos",
+      "heading": "Dos formas de montarlo: con polea/mosquetón o directamente sobre barra",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta instalar nada complejo en casa. Según dónde celebres el cumpleaños, elige uno de estos dos sistemas:"
+      ],
+      "bullets": [
+        "Sistema A (con mosquetón o polea simple): pasa una cinta de anclaje o cuerda corta alrededor de una viga o rama gruesa, cuelga un mosquetón liso o polea metálica de ferretería y pasa por dentro la cuerda principal de 7 metros. Desliza suavísimo sin desgastar la cuerda.",
+        "Sistema B (directo sobre barra lisa o portería): pasa la cuerda de 7 metros directamente por encima de una barra metálica pintada o rama lisa sin corteza áspera, ata un extremo a la piñata y sujeta el otro extremo desde 3 metros de distancia."
+      ]
+    },
+    {
+      "id": "alturas-y-movimiento-segun-edad",
+      "heading": "A qué altura colocar la piñata según la edad del niño",
+      "level": 2,
+      "paragraphs": [
+        "El adulto que maneja la cuerda puede regular en tiempo real la dificultad siguiendo esta referencia práctica:"
+      ],
+      "table": {
+        "caption": "Altura y movimiento recomendado al operar la polea de la piñata",
+        "headers": [
+          "Edad del turno",
+          "Altura base de la piñata",
+          "Movimiento con cuerda",
+          "Antifaz"
+        ],
+        "rows": [
+          [
+            "3 a 5 años",
+            "Altura del pecho del niño (~85–95 cm)",
+            "Quieta (sin balancear)",
+            "Sin antifaz o flojo"
+          ],
+          [
+            "6 a 8 años",
+            "Altura de los hombros (~110–125 cm)",
+            "Quieta o vaivén muy suave",
+            "Con antifaz (1–2 giros)"
+          ],
+          [
+            "9 a 14 años",
+            "Por encima de la cabeza (~140–160 cm)",
+            "Subir/bajar ligero en los últimos golpes",
+            "Con antifaz (3 giros)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reglas-seguridad-operador-polea",
+      "heading": "Reglas de seguridad para el adulto que maneja la cuerda",
+      "level": 2,
+      "paragraphs": [
+        "Quien sujeta la cuerda controla el ritmo del juego y la seguridad de todos. Sitúate siempre al menos a 3,5 metros de distancia de la vertical de la piñata, en un lateral despejado fuera de la trayectoria del palo.",
+        "Nunca enredes la cuerda alrededor de tu muñeca ni de los dedos: si una piñata de 3 kilos cae de golpe o alguien engancha el palo en la cuerda, podría hacerte daño en la mano. Sujétala con la palma firme y usa un guante fino si la cuerda es estrecha."
+      ],
+      "callout": {
+        "label": "Juego limpio",
+        "text": "Evita subir la piñata demasiado rápido justo cuando un niño pequeño va a golpear: hazlo solo como broma suave en niños de 9–12 años tras dejarles dar al menos un golpe real."
+      }
+    },
+    {
+      "id": "donde-anclar-en-parque-o-terraza",
+      "heading": "Dónde anclarla si no tienes árbol ni pérgola en casa",
+      "level": 2,
+      "paragraphs": [
+        "Si celebras en un patio sin árboles, puedes usar la barra superior de un columpio resistente (retirando antes los asientos), el travesaño de una portería metálica fija o, en parques públicos, una rama viva de al menos 10 cm de grosor situada a unos 2,5–3 metros del suelo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos metros de cuerda necesito para montar una polea de piñata?",
+      "answer": "Calcula siempre el doble de la altura del punto de anclaje más 3 metros extra para poder alejarte del niño que golpea. En la práctica, una cuerda de 7 a 8 metros sirve para casi cualquier árbol o pérgola."
+    },
+    {
+      "question": "¿Qué diámetro de cuerda es mejor para que deslice bien?",
+      "answer": "Una cuerda trenzada de nailon o poliéster de entre 5 mm y 6 mm desliza muy bien por mosquetones y poleas simples, aguanta más de 50 kg de tracción y no corta las manos."
+    },
+    {
+      "question": "¿Se puede montar una polea dentro de casa?",
+      "answer": "Solo si dispones de una viga vista sólida y un espacio libre de 3 metros alrededor sin lámparas ni muebles. No uses nunca ganchos adhesivos ni alcayatas finas en techos de pladur."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinatas-cumpleanos-infantil",
+    "mejores-palos-antifaces-kits-romper-pinata",
+    "pinata-unicornio-3d-relaxdays-xxl",
+    "pinata-burrito-mexicano-unique-party",
+    "mejores-maquinas-burbujas-algodon-palomitas-fiestas"
+  ]
+}

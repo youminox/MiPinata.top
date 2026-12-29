@@ -1,0 +1,216 @@
+{
+  "id": 270,
+  "slug": "orden-colocacion-comida-dulce-salado-candy-bar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vajillas-desechables-manteles-candy-bar",
+  "title": "Orden Visual para Colocar Salado, Dulce y Tarta en la Mesa",
+  "metaDescription": "Guía práctica paso a paso sobre como colocar comida en mesa dulce candy bar: cantidades reales, trucos seguros por edades, tabla útil y recomendación en Amazo",
+  "primaryKeyword": "como colocar comida en mesa dulce candy bar",
+  "secondaryKeywords": [
+    "como colocar comida",
+    "meri meri platos festoneados",
+    "cumpleanos infantil",
+    "guia paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa sobre como colocar comida en mesa dulce candy bar basada en tendencias de búsqueda en español",
+  "amazonBrandsModels": [
+    "Meri Meri Platos Festoneados"
+  ],
+  "partySpecBadge": {
+    "recommendedAges": "Todas las edades (accesible desde 3 años)",
+    "capacityOrPieces": "Mesa estándar de 150 a 180 cm para 12–20 invitados",
+    "materialOrFormat": "Distribución en 3 alturas (plana, media y pedestal)",
+    "assemblyTime": "35 a 45 minutos antes de la llegada",
+    "safetyStandard": "Sin vidrio ni velas encendidas en el borde delantero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colocar comida en una mesa dulce o candy bar sin que se forme un atasco ni se mezclen sabores, sitúa la tarta en el eje central trasero sobre un soporte elevado, coloca los platos y servilletas en el extremo izquierdo como punto de inicio del recorrido, agrupa los bocados salados en la zona delantera de fácil alcance y reserva el tercio derecho o los niveles altos para chuches y cupcakes. Dejar 15 cm libres en el borde frontal evita vuelcos accidentales cuando los niños se acercan.",
+  "products": [
+    {
+      "name": "Meri Meri Platos Festoneados",
+      "badge": "Vajilla recomendada",
+      "bestFor": "Presentar raciones individuales de tarta y aperitivos sin recargar la mesa",
+      "category": "Platos desechables decorativos",
+      "capacitySpec": "Pack de 8 a 12 platos de 23 cm en cartón rígido",
+      "ageSpec": "Apto para todas las edades",
+      "priceRange": "7 € – 11 €",
+      "keySpecs": [
+        "Cartón de alto gramaje con borde festoneado y detalle dorado o pastel",
+        "Diámetro de 23 cm válido tanto para merienda salada como para porción de tarta",
+        "No se dobla al sostenerlo con una sola mano",
+        "Colores coordinados que encajan en mesas dulces temáticas"
+      ],
+      "pros": [
+        "Aportan acabado fotogénico inmediato sin necesidad de manteles complejos",
+        "Resisten sándwiches húmedos o crema de tarta sin traspasar"
+      ],
+      "cons": [
+        "El pack suele traer 8 unidades, por lo que para 16 niños hacen falta dos paquetes"
+      ],
+      "analysis": "Al montar una mesa de cumpleaños infantil, la pila de platos ocupa el primer punto visual del recorrido. Los platos festoneados de Meri Meri destacan porque mantienen la rigidez incluso cuando un niño de 5 años camina sujetando el plato con una mano mientras coge una servilleta con la otra. Su borde troquelado enmarca la comida y permite prescindir de bandejas extra para porciones ya servidas.",
+      "queryES": "Meri Meri Platos Festoneados",
+      "queryUS": "Meri Meri Scalloped Party Plates"
+    },
+    {
+      "name": "Wilton Soporte Cupcakes 3 Pisos",
+      "badge": "Elevador práctico",
+      "bestFor": "Ganar altura en el fondo de la mesa sin ocupar demasiado ancho",
+      "category": "Soporte de cartón o acrílico",
+      "capacitySpec": "Capacidad para 18 a 24 cupcakes o bolsitas de chuches",
+      "ageSpec": "Uso adulto para montaje",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Tres bandejas circulares escalonadas de montaje rápido sin tornillos",
+        "Superficie fácil de limpiar con un paño húmedo",
+        "Base ancha que aporta estabilidad sobre manteles finos"
+      ],
+      "pros": [
+        "Duplica el espacio útil de una mesa pequeña de 120 cm",
+        "Desmontable y plano para guardar en un cajón tras la fiesta"
+      ],
+      "cons": [
+        "No conviene cargarlo con tartas pesadas de más de 2 kg"
+      ],
+      "analysis": "Una mesa plana donde todas las bandejas están a ras del mantel parece vacía y obliga a los niños a estirarse sobre la comida delantera para alcanzar lo del fondo. Colocar un soporte de 3 pisos en uno de los laterales traseros crea volumen vertical al instante y mantiene los cupcakes protegidos hasta el momento del postre.",
+      "queryES": "Wilton Soporte Cupcakes 3 Pisos",
+      "queryUS": "Wilton 3 Tier Cupcake Stand"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-flujo-izquierda-derecha",
+      "heading": "La regla del recorrido: de izquierda a derecha para evitar atascos",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al montar una mesa dulce es colocar los platos en el centro junto a la tarta y repartir las bandejas al azar. Cuando llegan diez niños a la vez, todos se amontonan en el medio bloqueando el paso y tirando vasos sin querer.",
+        "Organiza siempre la mesa como una línea fluida de izquierda a derecha. En el extremo izquierdo coloca la pila de platos, las servilletas y los cubiertos si hacen falta; a continuación sitúa los bocados salados, después los snacks ligeros y deja el tramo final para las bebidas o los recipientes con dulces pequeños. Así el grupo avanza en una sola dirección y se despeja la zona frontal."
+      ],
+      "bullets": [
+        "Platos y servilletas: siempre al principio del recorrido, nunca debajo de una bandeja.",
+        "Pinzas de plástico o palas pequeñas: una por cada cuenco de gominolas para evitar manos directas.",
+        "Zona de bebidas: si tienes espacio, colócalas en una esquina extrema o en una mesita auxiliar para que los derrames no mojen las galletas."
+      ]
+    },
+    {
+      "id": "zonas-salado-dulce-tarta",
+      "heading": "Dónde va cada bloque: salado, dulce y tarta protagonista",
+      "level": 2,
+      "paragraphs": [
+        "La tarta es el punto focal de todas las fotos, pero no debe estar al alcance de los manotazos durante la primera hora de juego. Colócala centrada en la parte trasera sobre un pie elevado de entre 12 y 18 cm de altura; de ese modo queda enmarcada por el fondo decorativo y protegida por las bandejas bajas situadas delante.",
+        "La comida salada (medias noches, triángulos de sándwich, empanadillas o palitos de pan) debe ocupar la primera línea delantera y el lado izquierdo, porque es lo primero que se consume en la merienda. Los dulces blandos, galletas decoradas y cupcakes se sitúan en el lado derecho y en un segundo nivel intermedio para equilibrar visualmente ambos lados de la tarta."
+      ],
+      "callout": {
+        "label": "Truco visual",
+        "text": "Repite la simetría por alturas, no por productos idénticos: si a la derecha pones una torre de cupcakes de 30 cm, equilibra la izquierda con dos tarros altos de palitos salados o un soporte con brochetas de fruta."
+      }
+    },
+    {
+      "id": "tabla-alturas-y-ubicacion",
+      "heading": "Mapa de alturas y distancias seguras según la edad",
+      "level": 2,
+      "paragraphs": [
+        "No todas las mesas funcionan igual si celebras un tercer cumpleaños frente a uno de diez años. Ajustar la altura de las bandejas y el margen del borde frontal reduce casi a cero los accidentes con manteles tirados o vasos volcados.",
+        "Esta tabla resume la distribución recomendada según el tipo de alimento y la zona exacta de la mesa:"
+      ],
+      "table": {
+        "caption": "Distribución práctica de alimentos y alturas en mesa de 150–180 cm",
+        "headers": [
+          "Bloque de comida",
+          "Ubicación en la mesa",
+          "Altura recomendada",
+          "Recipiente ideal"
+        ],
+        "rows": [
+          [
+            "Platos y servilletas",
+            "Extremo izquierdo delantero",
+            "A ras de mesa (0 cm)",
+            "Pila estable máx. 15 uds"
+          ],
+          [
+            "Salado (sándwiches, snacks)",
+            "Franja delantera izquierda-centro",
+            "Bajo (2 a 6 cm)",
+            "Bandejas planas de cartón o melamina"
+          ],
+          [
+            "Tarta de cumpleaños",
+            "Centro trasero",
+            "Alto (12 a 18 cm)",
+            "Pie de tarta ancho y antideslizante"
+          ],
+          [
+            "Cupcakes y galletas",
+            "Lateral derecho medio-trasero",
+            "Escalonado (10 a 25 cm)",
+            "Stand de 2 o 3 pisos"
+          ],
+          [
+            "Chuches y palomitas",
+            "Franja delantera derecha",
+            "Bajo-medio (5 a 12 cm)",
+            "Boles de plástico duro o cajas kraft"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cantidades-reales-sin-saturar",
+      "heading": "Cuántas bandejas poner para que la mesa luzca llena sin desperdicio",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los fallos más costosos es comprar veinte platos distintos de comida y amontonarlos sin huecos. Cuando las bandejas se tocan entre sí, la mesa parece desordenada a los diez minutos de empezar la fiesta.",
+        "Calcula entre 3 y 4 dedos de separación alrededor de cada fuente. Es mucho más limpio sacar bandejas medianas e ir reponiendo desde la cocina a mitad de la tarde que dejar toda la comida expuesta al sol o al calor del salón desde el minuto uno. Para 15 niños bastan dos bandejas saladas, dos boles de snacks, un soporte de cupcakes, tres recipientes de chuches y la tarta."
+      ],
+      "bullets": [
+        "Margarina o crema de tarta: mantenla en nevera hasta 20 minutos antes de cantar el cumpleaños si hace más de 24 °C.",
+        "Bolsas individuales: en fiestas con niños de 3 a 5 años, repartir vasitos individuales de palomitas evita peleas por los boles grandes."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-montar",
+      "heading": "Errores frecuentes de seguridad e higiene en mesas infantiles",
+      "level": 2,
+      "paragraphs": [
+        "Evita a toda costa jarrones de cristal pesado, portavelas altos o tarros de vidrio sin tapa en la zona donde alcanzan los niños. Un codazo involuntario al coger una servilleta puede romper el cristal sobre la comida e inutilizar toda la mesa dulce.",
+        "Tampoco coloques el mantel demasiado largo si hay niños que gatean o corren alrededor: un faldón que arrastra por el suelo invita a tropezar y arrastrar toda la merienda. Ajusta el mantel a unos 15 cm por encima del suelo o fíjalo por debajo de las esquinas de la mesa con cinta de doble cara."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se ponen primero las cosas saladas o las dulces en la mesa?",
+      "answer": "Es más práctico colocar lo salado en la parte izquierda y delantera (al inicio del recorrido junto a los platos) y lo dulce en la zona derecha y trasera. Así los niños se sirven primero la merienda salada antes de llenarse de azúcar."
+    },
+    {
+      "question": "¿Con cuánta antelación conviene montar la mesa dulce?",
+      "answer": "La estructura vacía (mantel, soportes elevados, platos, servilletas y tarros secos cerrados) se puede montar la noche anterior o 3 horas antes. La comida fresca y los sándwiches se sacan 20 minutos antes de que lleguen los invitados."
+    },
+    {
+      "question": "¿Qué tamaño de mesa necesito para 15 invitados?",
+      "answer": "Una mesa rectangular de entre 150 y 180 cm de largo por 75 cm de fondo es suficiente para colocar platos, salado, dulces y tarta con espacio visual entre bandejas."
+    },
+    {
+      "question": "¿Cómo evitar que los niños cojan las chuches antes de la merienda?",
+      "answer": "Coloca los boles de golosinas en la parte trasera elevada o tápalos con campanas ligeras y bolsitas individuales hasta que termine el turno de lo salado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vajillas-desechables-cumpleanos-infantil",
+    "mejores-manteles-soportes-mesa-dulce-candy-bar",
+    "ginger-ray-vajilla-eco-plastic-free-pastel",
+    "wilton-soporte-cupcakes-3-pisos-candy-bar",
+    "mejores-maquinas-burbujas-algodon-palomitas-fiestas"
+  ]
+}

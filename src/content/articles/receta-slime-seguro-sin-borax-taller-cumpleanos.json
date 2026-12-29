@@ -1,0 +1,198 @@
+{
+  "id": 112,
+  "slug": "receta-slime-seguro-sin-borax-taller-cumpleanos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-animacion-maquinas-fiesta",
+  "title": "Taller de Slime Seguro sin Bórax para Cumpleaños (Paso a Paso)",
+  "metaDescription": "Guía práctica paso a paso sobre receta slime seguro sin borax cumpleanos: cantidades reales, trucos seguros por edades, tabla útil y recomendación en Amazon.",
+  "primaryKeyword": "receta slime seguro sin borax cumpleanos",
+  "secondaryKeywords": [
+    "receta slime seguro",
+    "play-doh mega pack",
+    "cumpleanos infantil",
+    "guia paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa sobre receta slime seguro sin borax cumpleanos basada en tendencias de búsqueda en español",
+  "amazonBrandsModels": [
+    "Play-Doh Mega Pack"
+  ],
+  "partySpecBadge": {
+    "recommendedAges": "5 a 12 años (no ingerir; lavado de manos tras jugar)",
+    "capacityOrPieces": "10–15 raciones en botes con tapa individuales",
+    "materialOrFormat": "Cola blanca escolar sin disolventes + líquido de lentillas + bicarbonato",
+    "assemblyTime": "25 a 30 minutos de taller controlado",
+    "safetyStandard": "100 % libre de polvo de bórax puro y detergentes agresivos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer un taller de slime seguro sin bórax puro en un cumpleaños infantil, utiliza esta proporción exacta por niño: 100 ml de cola blanca escolar lavable (o transparente PVA), 1/2 cucharadita rasa de bicarbonato sódico y 1 a 1,5 cucharadas de líquido de lentillas salino (que contenga ácido bórico suave en solución oftálmica) o bien almidón de maíz con gel de baño para una versión ultrablanda sin químicos para menores de 5 años. Trabaja sobre boles desechables o vasos anchos y entrega a cada invitado un tarrito con tapa para que se lo lleve limpio a casa.",
+  "products": [
+    {
+      "name": "Play-Doh Mega Pack",
+      "badge": "Alternativa cero manchas",
+      "bestFor": "Si hay invitados menores de 4 años o prefieres un taller sensorial sin pegamento líquido",
+      "category": "Masas de modelar seguras",
+      "capacitySpec": "36 botes de colores variados",
+      "ageSpec": "2 a 8 años",
+      "priceRange": "20 € – 28 €",
+      "keySpecs": [
+        "36 botes individuales listos para abrir y repartir sin mezclas",
+        "Fórmula no tóxica clásica testada para niños desde 2 años",
+        "No mancha sofás ni ropa si se deja secar antes de cepillar",
+        "Cada niño se lleva 2 o 3 botes de recuerdo tras el taller"
+      ],
+      "pros": [
+        "Cero preparación de ingredientes ni riesgo de que no cuaje la mezcla",
+        "Totalmente segura si asisten hermanos pequeños de 2 o 3 años"
+      ],
+      "cons": [
+        "No tiene la textura elástica y pegajosa del slime casero (para mayores de 7 años)"
+      ],
+      "analysis": "El taller de slime es un éxito absoluto entre los 6 y los 11 años, pero si en el cumpleaños hay niños de 3 años que tienden a meterse todo en la boca o no quieres lidiar con cola blanca en la alfombra, tener un Mega Pack de Play-Doh como plan paralelo o alternativa limpia te quita todo el estrés. Los 36 botes permiten montar mesas de modelado al instante y repartir recuerdos.",
+      "queryES": "Play-Doh Mega Pack 36 Botes",
+      "queryUS": "Play-Doh Mega Pack 36 Cans"
+    },
+    {
+      "name": "Kit Tarros Herméticos y Espátulas para Slime",
+      "badge": "Organización limpia",
+      "bestFor": "Que cada invitado mezcle su ración y la guarde cerrada sin ensuciar mochilas",
+      "category": "Accesorios taller slime",
+      "capacitySpec": "12–24 botes de 150 ml con tapa de rosca o presión",
+      "ageSpec": "5 a 12 años",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Envases de plástico PET transparentes con cierre firme",
+        "Evitan que el slime se seque al aire al terminar la fiesta",
+        "Fáciles de etiquetar con el nombre de cada niño en la tapa"
+      ],
+      "pros": [
+        "Eliminan las bolsas zip abiertas que se rompen en el coche de vuelta",
+        "Cada niño ve el color de su slime a través del bote"
+      ],
+      "cons": [
+        "Hay que limpiar el borde antes de enroscar si quedó cola fresca"
+      ],
+      "analysis": "El mayor error de un taller de slime de cumpleaños es no tener dónde guardarlo al terminar: si los niños se lo llevan en la mano o en una servilleta, acabará pegado al asiento del coche de sus padres. Un pack de tarros de 150 ml con tapa convierte la actividad en un recuerdo ordenado y limpio.",
+      "queryES": "Botes Con Tapa Para Slime 150 ml",
+      "queryUS": "Slime Containers with Lids 150ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-evitar-borax-puro",
+      "heading": "Por qué evitar el bórax en polvo y detergentes fuertes con niños",
+      "level": 2,
+      "paragraphs": [
+        "Las recetas antiguas de internet recomendaban disolver bórax puro en polvo (borato de sodio concentrado) o usar detergente líquido industrial de lavadora. El bórax en polvo sin diluir es irritante para la piel infantil, los ojos y las vías respiratorias si un niño lo manipula directamente o inhala polvo al mezclarlo.",
+        "La alternativa segura en talleres domésticos es sustituirlo por bicarbonato sódico de cocina combinado con una pequeña dosis de solución salina oftálmica (líquido de lentillas estándar) o, en niños muy pequeños, hacer un slime comestible o masa sensorial únicamente con maicena y yogur o gel suave."
+      ],
+      "callout": {
+        "label": "Regla de higiene",
+        "text": "Indica a todos los niños que deben lavarse bien las manos con agua y jabón justo al terminar el taller de slime y antes de acercarse a la mesa de la merienda o la tarta."
+      }
+    },
+    {
+      "id": "receta-exacta-por-nino",
+      "heading": "Receta paso a paso y cantidades exactas por invitado",
+      "level": 2,
+      "paragraphs": [
+        "Para que no haya caos midiendo litros de cola en medio de la fiesta, prepara las estaciones con vasos medidores pequeños o sirve tú mismo la base de cola blanca en el bol de cada niño:",
+        "1) Vierte 100 ml de cola blanca escolar lavable (o cola transparente PVA) en un vaso ancho. 2) Deja que cada niño añada 2 gotas de colorante alimentario y una pizca de purpurina de papel o bolitas de espuma si quiere. 3) Mezcla 1/2 cucharadita rasa de bicarbonato sódico removiendo bien con palo de polo. 4) Añade 1 cucharada sopera de líquido de lentillas y remueve fuerte 30 segundos hasta que se despegue de las paredes. Si sigue pegajoso, añade media cucharadita más de líquido de lentillas y amasa con las manos."
+      ],
+      "bullets": [
+        "Para 12 niños necesitarás aproximadamente 1,2 litros de cola escolar (compra garrafa de 1,5 L o 2 L).",
+        "1 bote de líquido de lentillas de 360 ml da de sobra para 15 niños.",
+        "1 caja estándar de bicarbonato sódico alcanza para todo el grupo."
+      ]
+    },
+    {
+      "id": "tabla-variantes-segun-edad",
+      "heading": "Qué receta elegir según la edad de los niños",
+      "level": 2,
+      "paragraphs": [
+        "No todas las edades manejan igual la textura pegajosa inicial del slime. Adapta la fórmula según el grupo:"
+      ],
+      "table": {
+        "caption": "Recetas de slime seguro adaptadas por edad",
+        "headers": [
+          "Edad del grupo",
+          "Fórmula recomendada",
+          "Dificultad de limpieza",
+          "Supervisión"
+        ],
+        "rows": [
+          [
+            "2 a 4 años",
+            "Play-Doh o maicena + agua (oobleck)",
+            "Muy baja",
+            "No usar cola ni activadores"
+          ],
+          [
+            "5 a 7 años",
+            "Cola blanca lavable + bicarbonato + líquido lentillas",
+            "Media",
+            "Adulto dosifica el activador"
+          ],
+          [
+            "8 a 12 años",
+            "Cola transparente PVA + colorante + activador",
+            "Baja (saben amasar)",
+            "Supervisión general"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-montar-mesa-taller-sin-desastres",
+      "heading": "Cómo montar la mesa del taller para no manchar la casa",
+      "level": 2,
+      "paragraphs": [
+        "Cubre la mesa con un mantel grueso de papel kraft o plástico reutilizable sujeto con cinta de pintor por debajo, y coloca un rollo de papel de cocina y toallitas húmedas en cada extremo.",
+        "Prohíbe jugar con el slime encima de alfombras, sofás o cojines: el taller se hace sentado en la mesa y, en cuanto termina, cada niño mete su bola dentro del tarro con tapa y escribe su nombre."
+      ]
+    },
+    {
+      "id": "truco-si-cae-slime-en-ropa",
+      "heading": "Truco rápido si cae slime en la camiseta de un invitado",
+      "level": 2,
+      "paragraphs": [
+        "Si a algún niño se le pega un trozo en la ropa, nunca intentes frotarlo con agua caliente porque fijarás la cola en las fibras. Aplica vinagre blanco de limpieza directamente sobre la mancha, espera dos minutos a que disuelva el polímero, raspa suavemente con una cuchara y aclara con agua tibia y jabón."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve cualquier líquido de lentillas para que cuaje el slime?",
+      "answer": "Debe ser una solución salina que incluya borato sódico o ácido bórico en su lista de ingredientes (la mayoría de soluciones únicas económicas de supermercado lo llevan); las soluciones de peróxido no sirven."
+    },
+    {
+      "question": "¿Cuánto tiempo se conserva el slime casero en su tarro?",
+      "answer": "Bien cerrado en un bote hermético dura entre 2 y 4 semanas antes de perder elasticidad o resecarse."
+    },
+    {
+      "question": "¿Se puede usar cola de barra en lugar de cola blanca líquida?",
+      "answer": "No, la cola de barra sólida no se mezcla con el activador; necesitas obligatoriamente cola blanca escolar líquida PVA o cola transparente escolar."
+    },
+    {
+      "question": "¿Qué hago si el slime queda demasiado duro y se rompe al estirarlo?",
+      "answer": "Ocurre por pasarse con el líquido de lentillas. Puedes ablandarlo amasándolo con unas gotas de crema hidratante corporal infantil o agua tibia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-burbujas-algodon-palomitas-fiestas",
+    "mejores-kits-pintacaras-manualidades-cumpleanos",
+    "snazaroo-kit-pintacaras-ultimate-party",
+    "gazillion-tornado-maquina-burbujas",
+    "mejores-bolsas-cumpleanos-infantiles-regalos"
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": 91,
+  "slug": "como-elegir-golosinas-aptas-celiacos-alergias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rellenos-pinata-juguetes-premios",
+  "title": "Guía de Golosinas sin Gluten, sin Leche ni Frutos Secos",
+  "metaDescription": "Guía práctica paso a paso sobre chuches sin gluten ni alergenos para pinatas: cantidades reales, trucos seguros por edades, tabla útil y recomendación en Amaz",
+  "primaryKeyword": "chuches sin gluten ni alergenos para pinatas",
+  "secondaryKeywords": [
+    "chuches sin gluten",
+    "fini fiesta mix sin gluten",
+    "cumpleanos infantil",
+    "guia paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa sobre chuches sin gluten ni alergenos para pinatas basada en tendencias de búsqueda en español",
+  "amazonBrandsModels": [
+    "Fini Fiesta Mix Sin Gluten"
+  ],
+  "partySpecBadge": {
+    "recommendedAges": "4 a 12 años (revisión de etiquetado obligatoria)",
+    "capacityOrPieces": "1 kg a 1,5 kg en sobres cerrados de fábrica",
+    "materialOrFormat": "Bolsitas individuales selladas con lote visible",
+    "safetyStandard": "Sin contaminación cruzada y sin frutos secos ocultos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para rellenar una piñata con chuches sin gluten ni alérgenos principales de forma segura, compra exclusivamente bolsas de fábrica cerradas individualmente con sello 'Sin Gluten' y listado completo de ingredientes visible en cada unidad (o en la caja original guardada). Evita por completo los caramelos a granel de tiendas de barrio por el riesgo de contaminación cruzada en las palas, descarta chocolatinas con trazas de leche o frutos secos y prioriza gominolas de pectina, nubes certificadas, piruletas de caramelo duro y snacks horneados de maíz.",
+  "products": [
+    {
+      "name": "Fini Fiesta Mix Sin Gluten",
+      "badge": "Opción segura",
+      "bestFor": "Rellenar piñatas mixtas garantizando ausencia de gluten",
+      "category": "Golosinas envueltas sin gluten",
+      "capacitySpec": "Bolsa de 1 kg (aprox. 85–100 piezas envueltas)",
+      "ageSpec": "4 a 12 años",
+      "priceRange": "11 € – 15 €",
+      "keySpecs": [
+        "Surtido de gominolas, caramelos masticables y nubes envueltos uno a uno",
+        "Certificado sin gluten indicado de forma clara en el envase",
+        "Envoltorio higiénico que resiste caídas de la piñata sin ensuciarse",
+        "Variedad de sabores frutales que gusta tanto a celíacos como al resto"
+      ],
+      "pros": [
+        "Evita tener que separar dos piñatas distintas en el cumpleaños",
+        "Cada pieza va sellada de fábrica sin contacto con mostradores"
+      ],
+      "cons": [
+        "Algunas referencias del mix pueden contener gelatina porcina si hay invitados veganos"
+      ],
+      "analysis": "El surtido Fini Fiesta Mix Sin Gluten resuelve de un plumazo el problema de mezclar niños celíacos con invitados sin intolerancias. Al venir cada caramelo o gominola en su propio envoltorio termosellado, no hay riesgo de que se manche al caer al suelo cuando se rompe la piñata. Además, la textura y el sabor son idénticos a las chuches convencionales, de modo que nadie siente que lleva un dulce distinto. Recuerda conservar la bolsa exterior hasta el final de la fiesta por si algún padre necesita comprobar el listado de ingredientes o posibles trazas de leche.",
+      "queryES": "Fini Fiesta Mix Sin Gluten",
+      "queryUS": "Gluten Free Wrapped Candy Mix Pinata"
+    },
+    {
+      "name": "Chupa Chups The Best Of 100 Unidades",
+      "badge": "Sin leche ni frutos secos",
+      "bestFor": "Añadir piruletas clásicas sin gluten y sin lácteos (revisar sabores)",
+      "category": "Caramelos con palo envueltos",
+      "capacitySpec": "Bote o bolsa de 100 unidades (1,2 kg)",
+      "ageSpec": "5 a 12 años",
+      "priceRange": "16 € – 22 €",
+      "keySpecs": [
+        "Sabores frutales y cola libres de gluten y frutos secos",
+        "Importante: retirar los sabores crema/fresa-nata si hay alérgicos a la leche",
+        "Envase individual resistente para piñatas de golpear"
+      ],
+      "pros": [
+        "Cunden muchísimo en piñatas grandes y mesas dulces",
+        "Fáciles de revisar por sabor antes de introducirlos"
+      ],
+      "cons": [
+        "Los sabores cremosos llevan suero lácteo, por lo que hay que separarlos si hay APLV"
+      ],
+      "analysis": "Las piruletas clásicas de caramelo duro son una base muy fiable cuando buscas controlar alérgenos, porque los sabores de fresa, naranja, manzana o cola no llevan gluten, huevo ni frutos secos. El único punto crítico es revisar el lote si asiste algún niño con alergia a la proteína de la leche de vaca (APLV): en el surtido The Best Of vienen unidades de fresa-nata y choco-vainilla que sí contienen derivados lácteos, así que basta con apartarlas para los adultos.",
+      "queryES": "Chupa Chups The Best Of 100",
+      "queryUS": "Chupa Chups Assorted 100 Pack"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-de-oro-contaminacion-cruzada",
+      "heading": "Por qué las chuches a granel son peligrosas en alergias",
+      "level": 2,
+      "paragraphs": [
+        "Muchos padres preguntan al vendedor de la tienda de chucherías si un regaliz o una nube lleva gluten, pero olvidan el verdadero problema: la contaminación cruzada. En los expositores a granel se usa la misma pala para coger gominolas sin gluten que para servir regalices hechos con harina de trigo o bombones con avellana.",
+        "Para un niño celíaco o con alergia severa a frutos secos, una simple traza transferida en una pinza basta para provocar una reacción. Por eso, en cumpleaños infantiles la norma estricta es utilizar únicamente golosinas envasadas individualmente en origen y revisar el paquete grande antes de vaciarlo en la piñata."
+      ],
+      "callout": {
+        "label": "Protocolo con familias",
+        "text": "Pregunta en el formulario o grupo de WhatsApp de la invitación si algún invitado tiene celiaquía, APLV, alergia al huevo o a los frutos secos al menos siete días antes."
+      }
+    },
+    {
+      "id": "alergenos-ocultos-en-golosinas",
+      "heading": "Alérgenos ocultos más frecuentes en dulces de piñata",
+      "level": 2,
+      "paragraphs": [
+        "Leer la etiqueta rápida evita sustos de última hora. Hay ingredientes que parecen inofensivos pero esconden alérgenos muy comunes en edad infantil:",
+        "En las gominolas elásticas y regalices blandos, el espesante habitual es harina de trigo (gluten). En las chocolatinas y huevos de chocolate, aunque no tengan trozos visibles, casi siempre aparecen trazas de leche, soja, cacahuete y avellana por compartirse línea de producción. Y en algunos caramelos ácidos o nubes recubiertas puede haber proteína láctea o huevo en los agentes de glaseado."
+      ],
+      "bullets": [
+        "Gluten: presente en regalices rojos/negros, ladrillos pica-pica, galletas y obleas.",
+        "Leche (APLV): presente en caramelos toffee, piruletas sabor nata, chocolates con leche y algunos snacks de queso.",
+        "Frutos secos y cacahuete: presentes en bombones, barritas de oblea, mazapanes y peladillas.",
+        "Huevo: posible en merengues secos, ciertas nubes esponjosas y bizcochitos industriales."
+      ]
+    },
+    {
+      "id": "tabla-rapida-chuches-aptas",
+      "heading": "Tabla comparativa de dulces según intolerancia o alergia",
+      "level": 2,
+      "paragraphs": [
+        "Cuando en una misma fiesta coinciden un niño celíaco y otro alérgico a la leche, lo más inteligente es diseñar un relleno común seguro para todos en lugar de hacer bolsitas separadas que hacen sentir diferente al niño alérgico.",
+        "Esta guía rápida te ayuda a filtrar qué meter en la piñata sin errores:"
+      ],
+      "table": {
+        "caption": "Guía de seguridad alimentaria para rellenos de piñata",
+        "headers": [
+          "Tipo de dulce",
+          "Sin Gluten",
+          "Sin Leche (APLV)",
+          "Sin Frutos Secos",
+          "Verificación clave"
+        ],
+        "rows": [
+          [
+            "Gominolas de pectina envueltas",
+            "Sí (con sello)",
+            "Sí (revisar etiqueta)",
+            "Sí (generalmente)",
+            "Confirmar 'Sin gluten' y sin trazas lácteas"
+          ],
+          [
+            "Piruletas caramelo duro frutal",
+            "Sí",
+            "Sí (evitar sabores nata)",
+            "Sí",
+            "Descartar sabores crema o chocolate"
+          ],
+          [
+            "Nubes / Marshmallows envueltas",
+            "Sí (marcas certificadas)",
+            "Sí",
+            "Sí",
+            "Comprobar que no usen almidón de trigo"
+          ],
+          [
+            "Snacks de maíz horneado",
+            "Sí (100% maíz)",
+            "Depende del aroma",
+            "Sí",
+            "Elegir sabor original salado sin queso"
+          ],
+          [
+            "Monedas de chocolate",
+            "Solo certificadas",
+            "No (llevan leche)",
+            "Riesgo de trazas",
+            "Evitar si hay alergia severa a leche/frutos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternativas-no-alimentarias-seguras",
+      "heading": "Cómo combinar comida segura con juguetes pequeños",
+      "level": 2,
+      "paragraphs": [
+        "Si hay múltiples alergias graves en la clase (por ejemplo, celiaquía más alergia a frutos secos y huevo), reducir el peso de comida en la piñata y subir la proporción de detalles no comestibles te dará mucha tranquilidad. Una mezcla equilibrada es 50 % golosinas certificadas en bolsitas y 50 % juguetes ligeros.",
+        "Funcionan muy bien las pegatinas temáticas, sellos autoentintables, gomas de borrar divertidas, pulseras de silicona, tatuajes temporales y mini botes de plastilina (ojo: la plastilina tradicional suele llevar harina de trigo; si hay niños celíacos muy pequeños que se llevan las manos a la boca, opta por masilla sin trigo o juguetes plásticos)."
+      ]
+    },
+    {
+      "id": "como-entregar-y-etiquetar-bolsas",
+      "heading": "Protocolo el día de la fiesta para tranquilidad de los padres",
+      "level": 2,
+      "paragraphs": [
+        "Guarda los envases grandes originales junto a la mesa de los adultos o haz una foto nítida a la tabla de ingredientes de cada producto que hayas metido en la piñata. Cuando un padre pregunte si su hijo puede comer lo que ha recogido, enseñarle el paquete original resuelve cualquier duda en cinco segundos.",
+        "Si preparas bolsas de recuerdo individuales además de la piñata, coloca una pegatina con el nombre del niño en las bolsas especiales y comprueba dos veces que no se cuela ningún caramelo suelto de otro origen."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Todas las gominolas son sin gluten?",
+      "answer": "No. Muchas gominolas económicas y casi todos los regalices utilizan harina de trigo o jarabe de glucosa de trigo no purificado. Busca siempre el símbolo de la espiga barrada o la mención expresa 'Sin Gluten' en la bolsa."
+    },
+    {
+      "question": "¿La plastilina dentro de la piñata afecta a los niños celíacos?",
+      "answer": "La plastilina clásica como Play-Doh contiene trigo, por lo que no se ingiere pero requiere lavado de manos antes de comer tarta si el niño es muy pequeño. En niños mayores de 6 años no suele haber problema si no se la llevan a la boca."
+    },
+    {
+      "question": "¿Qué chocolates son seguros para una piñata con alérgicos?",
+      "answer": "En la práctica, casi ningún chocolate comercial económico está libre de trazas de leche y frutos secos. Si hay alérgicos a frutos secos o APLV, es mucho más seguro sustituir el chocolate por piruletas frutales o gominolas certificadas."
+    },
+    {
+      "question": "¿Cuántas piezas sin gluten necesito para 12 niños?",
+      "answer": "Con una bolsa de 1 kg (entre 85 y 100 piezas envueltas) tienes alrededor de 7 u 8 chuches por niño, cantidad suficiente si la combinas con 30 o 40 juguetes ligeros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-juguetes-relleno-pinata-cumpleanos",
+    "mejores-dulces-golosinas-rellenar-pinatas",
+    "play-doh-party-bag-pack-15-mini-botes",
+    "joyin-lote-150-juguetes-relleno-pinata",
+    "mejores-maquinas-burbujas-algodon-palomitas-fiestas"
+  ]
+}

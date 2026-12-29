@@ -1,0 +1,176 @@
+{
+  "id": 235,
+  "slug": "que-hacer-con-exceso-chuches-despues-cumpleanos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rellenos-pinata-juguetes-premios",
+  "title": "Cómo Dosificar las Chuches del Cumpleaños Sin Conflictos en Casa",
+  "metaDescription": "Guía práctica paso a paso sobre como gestionar exceso de dulces cumpleanos: cantidades reales, trucos seguros por edades, tabla útil y recomendación en Amazon",
+  "primaryKeyword": "como gestionar exceso de dulces cumpleanos",
+  "secondaryKeywords": [
+    "como gestionar exceso",
+    "play-doh party bag",
+    "cumpleanos infantil",
+    "guia paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa sobre como gestionar exceso de dulces cumpleanos basada en tendencias de búsqueda en español",
+  "amazonBrandsModels": [
+    "Play-Doh Party Bag"
+  ],
+  "partySpecBadge": {
+    "recommendedAges": "3 a 11 años",
+    "capacityOrPieces": "Ración pactada: 2–3 piezas tras merienda o fin de semana",
+    "materialOrFormat": "Bote transparente dosificador + intercambio por juguetes",
+    "assemblyTime": "10 minutos de clasificación en casa",
+    "safetyStandard": "Separar caramelos duros o con frutos secos en menores de 4 años"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para gestionar el exceso de dulces tras un cumpleaños sin rabietas ni prohibiciones de golpe, clasifica el botín junto a tu hijo esa misma tarde, retira las piezas no aptas por edad y pacta una regla visual clara: un tarro transparente pequeño en la cocina de donde puede elegir 2 o 3 chuches los viernes y sábados después de comer, o intercambiar parte de la bolsa por un detalle no comestible como un minibote de plastilina o cromos.",
+  "products": [
+    {
+      "name": "Play-Doh Party Bag",
+      "badge": "Alternativa para fiestas futuras",
+      "bestFor": "Reducir el volumen de azúcar en tu propia piñata mezclando juguetes y dulces",
+      "category": "Relleno sin azúcar para piñatas",
+      "capacitySpec": "15 minibotes de 28 g en colores surtidos",
+      "ageSpec": "3 a 8 años",
+      "priceRange": "10 € – 13 €",
+      "keySpecs": [
+        "15 unidades individuales selladas fáciles de repartir",
+        "Sustituye 300–400 gramos de azúcar en la piñata por juego creativo",
+        "Caben perfectamente en bolsas de recuerdo o conos de fiesta",
+        "Sin frutos secos, leche ni huevo"
+      ],
+      "pros": [
+        "Las familias agradecen volver a casa con algo útil en lugar de medio kilo de caramelos",
+        "Mantiene la ilusión del botín de piñata con menos azúcar"
+      ],
+      "cons": [
+        "Contiene trigo en su receta clásica"
+      ],
+      "analysis": "La forma más eficaz de evitar que cada niño acumule dos kilos de caramelos al mes entre cumpleaños de clase es empezar por nuestra propia fiesta. Sustituir la mitad del relleno de la piñata por minibotes de Play-Doh Party Bag reduce drásticamente el azúcar que se llevan los invitados sin que el botín pierda emoción ni volumen.",
+      "queryES": "Play-Doh Party Bag 15 Botes",
+      "queryUS": "Play-Doh Party Bag 15 Pack"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-prohibir-de-golpe-genera-conflicto",
+      "heading": "Por qué esconder la bolsa en secreto suele salir mal",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un niño vuelve de un cumpleaños con una bolsa de 400 gramos de gominolas y al día siguiente la bolsa 'desaparece' de la cocina, siente que le han quitado un premio que ganó jugando. Eso suele aumentar la obsesión por pedir dulces a todas horas.",
+        "Funciona mucho mejor pactar la norma antes o justo al llegar a casa, dándole al niño el control de elegir sus piezas favoritas mientras el adulto marca el ritmo de consumo."
+      ]
+    },
+    {
+      "id": "metodo-clasificacion-en-tres-montones",
+      "heading": "El método de los tres montones en 10 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Al volver de la fiesta, vaciad juntos la bolsa sobre la mesa de la cocina. Ese simple gesto convierte la gestión en un juego de clasificación y permite revisar de paso el estado de los envoltorios.",
+        "Separad las chuches en tres grupos claros:"
+      ],
+      "bullets": [
+        "Montón 1 (Favoritas): las 10 o 12 piezas que más le gustan para guardar en su tarro semanal.",
+        "Montón 2 (Seguridad / No aptas): caramelos duros, chicles o dulces con frutos secos si tiene menos de 4–5 años (se retiran o pasan a los adultos).",
+        "Montón 3 (Sobras / Intercambio): caramelos de sabores que no le convencen, listos para canjear o guardar para recetas."
+      ]
+    },
+    {
+      "id": "reglas-dosificacion-segun-edad",
+      "heading": "Cómo dosificar la ración semanal según la edad",
+      "level": 2,
+      "paragraphs": [
+        "Una vez elegido su tarro de favoritas, establecer un momento fijo evita negociaciones diarias después de cada cena. A los niños les da mucha seguridad saber exactamente cuándo toca.",
+        "En esta tabla tienes pautas realistas por tramo de edad:"
+      ],
+      "table": {
+        "caption": "Pauta práctica para dosificar dulces tras cumpleaños",
+        "headers": [
+          "Edad",
+          "Límite recomendado",
+          "Mejor momento",
+          "Truco sin rabietas"
+        ],
+        "rows": [
+          [
+            "3 a 5 años",
+            "1–2 piezas pequeñas",
+            "Fines de semana tras merienda",
+            "Cambiar parte por pegatinas o plastilina"
+          ],
+          [
+            "6 a 8 años",
+            "2–3 piezas",
+            "Viernes y sábado después de comer",
+            "Tarro transparente en balda visible"
+          ],
+          [
+            "9 a 11 años",
+            "2–3 piezas o 1 snack",
+            "Pactado por semana (ej. 2 días)",
+            "Autogestión con revisión el domingo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-truco-del-canje-por-juguetes",
+      "heading": "El truco del 'mercadillo de intercambio' en casa",
+      "level": 2,
+      "paragraphs": [
+        "Si se juntan tres cumpleaños en el mismo mes y el bote empieza a desbordarse, propón un canje transparente: por cada 15 caramelos o gominolas cerradas que entregue de su montón de sobras, elige un detalle pequeño pactado (un sobre de cromos, un cuaderno de pegatinas, un bote de plastilina o 15 minutos extra de cuento por la noche).",
+        "Casi todos los niños aceptan encantados el trueque porque sienten que ganan algo nuevo en lugar de perder dulces."
+      ],
+      "callout": {
+        "label": "Salud dental",
+        "text": "Si comen gominolas pegajosas o caramelos blandos, procura que sea justo antes de cepillarse los dientes o acompañados de un vaso de agua para no dejar azúcar adherido toda la tarde."
+      }
+    },
+    {
+      "id": "que-hacer-con-caramelos-sobrantes",
+      "heading": "Qué hacer con los caramelos duros o chocolates que nadie come",
+      "level": 2,
+      "paragraphs": [
+        "En lugar de tirarlos a la basura, guarda los caramelos duros sin abrir en un tarro hermético en la despensa: sirven para rellenar tu propia piñata si celebras una fiesta pronto o para llevar en la guantera del coche en viajes largos.",
+        "Las chocolatinas y nubes sobrantes se aprovechan muy bien picadas como topping para un bizcocho casero de fin de semana o unas tortitas de desayuno especial."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo aguantan las chuches de piñata guardadas en un tarro?",
+      "answer": "Los caramelos duros y gominolas envasadas individualmente aguantan entre 6 y 12 meses en un tarro hermético fresco y seco, lejos del sol directo."
+    },
+    {
+      "question": "¿Es mejor comerlas después de comer o en ayunas?",
+      "answer": "Siempre después de una comida principal o merienda equilibrada: así el azúcar se absorbe más despacio junto con otros nutrientes y no quita el hambre antes de cenar."
+    },
+    {
+      "question": "¿Qué hago si en la fiesta le dieron caramelos duros a un niño de 3 años?",
+      "answer": "Retíralos inmediatamente antes de que los pruebe por riesgo de atragantamiento y cámbiaselos al momento por una gominola blanda o un juguete pequeño que ya tengas preparado."
+    },
+    {
+      "question": "¿Cómo evitar acumular tantas chuches en nuestro propio cumpleaños?",
+      "answer": "Combina en tu piñata un 50 % de detalles sin azúcar (pegatinas, sellos, lápices, Play-Doh mini) y un 50 % de snacks o nubes ligeras en lugar de comprar 2 kilos de caramelos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-juguetes-relleno-pinata-cumpleanos",
+    "mejores-dulces-golosinas-rellenar-pinatas",
+    "play-doh-party-bag-pack-15-mini-botes",
+    "joyin-lote-150-juguetes-relleno-pinata",
+    "mejores-maquinas-burbujas-algodon-palomitas-fiestas"
+  ]
+}

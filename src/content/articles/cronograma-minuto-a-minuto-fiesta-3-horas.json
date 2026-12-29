@@ -1,0 +1,186 @@
+{
+  "id": 285,
+  "slug": "cronograma-minuto-a-minuto-fiesta-3-horas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-tematicos-cumpleanos",
+  "title": "Cronograma Minuto a Minuto de un Cumpleaños Infantil de 3 Horas",
+  "metaDescription": "Guía práctica paso a paso sobre cronograma horarios cumpleanos infantil 3 horas: cantidades reales, trucos seguros por edades, tabla útil y recomendación en A",
+  "primaryKeyword": "cronograma horarios cumpleanos infantil 3 horas",
+  "secondaryKeywords": [
+    "cronograma horarios cumpleanos",
+    "amscan kit cumpleaños",
+    "cumpleanos infantil",
+    "guia paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa sobre cronograma horarios cumpleanos infantil 3 horas basada en tendencias de búsqueda en español",
+  "amazonBrandsModels": [
+    "Amscan Kit Cumpleaños"
+  ],
+  "partySpecBadge": {
+    "recommendedAges": "4 a 10 años",
+    "capacityOrPieces": "Bloque total de 180 minutos (6 fases)",
+    "materialOrFormat": "Alternancia de juego activo, merienda, piñata y tarta",
+    "assemblyTime": "45 min de montaje previo antes de la hora de inicio",
+    "safetyStandard": "Margen de 15 min para llegadas escalonadas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El cronograma ideal para un cumpleaños infantil de 3 horas (por ejemplo, de 17:00 a 20:00) se divide en seis bloques claros: 25 minutos de recepción con actividad tranquila mientras llegan todos, 40 minutos de juegos activos dirigidos, 30 minutos de merienda salada, 30 minutos de segundo bloque de juegos o manualidad, 25 minutos para tarta, velas y apertura rápida de regalos, y los últimos 30 minutos para la piñata y entrega de bolsas de despedida.",
+  "products": [
+    {
+      "name": "Amscan Kit Cumpleaños",
+      "badge": "Montaje rápido",
+      "bestFor": "Dejar lista la mesa y la decoración en menos de 30 minutos antes de que lleguen",
+      "category": "Kit de decoración y vajilla",
+      "capacitySpec": "Packs para 8 o 16 invitados (platos, vasos, servilletas, mantel y guirnalda)",
+      "ageSpec": "3 a 11 años",
+      "priceRange": "16 € – 25 €",
+      "keySpecs": [
+        "Todo coordinado en una sola caja sin perder tiempo combinando piezas",
+        "Mantel plástico o papel grueso resistente a derrames de zumo",
+        "Platos de 23 cm válidos para merienda salada y tarta"
+      ],
+      "pros": [
+        "Te permite cumplir el montaje previo en media hora sin estrés",
+        "Recogida ultrarrápida al terminar la fiesta"
+      ],
+      "cons": [
+        "Para más de 16 niños conviene pedir dos packs o vasos extra"
+      ],
+      "analysis": "Un buen horario de fiesta empieza antes de la hora de convocatoria: si todavía estás hinchando globos o cortando servilletas cuando suena el timbre, el primer bloque se desordena. Contar con un kit completo de Amscan con vajilla y guirnalda a juego te asegura tener la mesa montada con margen de sobra.",
+      "queryES": "Amscan Kit Cumpleanos Infantil",
+      "queryUS": "Amscan Birthday Party Supplies Kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-tres-horas-es-el-limite",
+      "heading": "Por qué 3 horas es la duración justa (y qué pasa si te pasas)",
+      "level": 2,
+      "paragraphs": [
+        "Tres horas (180 minutos) permiten cubrir bienvenida, juegos, comida, tarta y piñata sin prisas ni agobios. Alargar un cumpleaños infantil a cuatro horas o más suele traducirse en cansancio acumulado, sobreexcitación por azúcar y rabietas en la última media hora.",
+        "Fijar en la invitación una hora exacta de inicio y fin ('de 17:00 a 20:00') ayuda a las familias a organizarse y te da una referencia clara para ir cerrando cada fase sin que la fiesta se estanque."
+      ]
+    },
+    {
+      "id": "tabla-cronograma-180-minutos",
+      "heading": "Tabla minuto a minuto para un cumpleaños de 17:00 a 20:00",
+      "level": 2,
+      "paragraphs": [
+        "Puedes adaptar las horas de inicio a tu horario de mañana (11:00–14:00) o tarde (17:00–20:00) manteniendo exactamente la misma duración de cada bloque:"
+      ],
+      "table": {
+        "caption": "Horario minuto a minuto recomendado para fiesta de 3 horas",
+        "headers": [
+          "Franja horaria",
+          "Duración",
+          "Actividad principal",
+          "Objetivo práctico"
+        ],
+        "rows": [
+          [
+            "17:00 – 17:25",
+            "25 min",
+            "Recepción + mesa de colorear o tatuajes",
+            "Absorber retrasos sin que los puntuales se aburran"
+          ],
+          [
+            "17:25 – 18:05",
+            "40 min",
+            "2 o 3 juegos activos (relevos, música)",
+            "Quemar energía inicial antes de sentarse"
+          ],
+          [
+            "18:05 – 18:35",
+            "30 min",
+            "Merienda salada y bebida",
+            "Reponer fuerzas con calma"
+          ],
+          [
+            "18:35 – 19:05",
+            "30 min",
+            "Búsqueda del tesoro o taller corto",
+            "Mantener cohesión tras comer"
+          ],
+          [
+            "19:05 – 19:30",
+            "25 min",
+            "Tarta, velas, fotos y regalos",
+            "Momento protagonista con todos sentados"
+          ],
+          [
+            "19:30 – 20:00",
+            "30 min",
+            "Piñata + reparto bolsas de recuerdo",
+            "Clímax final y despedida ordenada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-primeros-25-minutos",
+      "heading": "Cómo gestionar la llegada escalonada de los invitados",
+      "level": 2,
+      "paragraphs": [
+        "Nunca empieces el juego estrella a las 17:05 porque la mitad de los niños todavía estarán entrando por la puerta con sus regalos. Prepara una estación pasiva cerca de la entrada: unos folios temáticos con ceras, pegatinas o un rincón de tatuajes temporales al agua.",
+        "De ese modo, quien llega puntual está entretenido desde el primer minuto y quien llega quince minutos tarde se incorpora sin haber perdido la dinámica principal ni interrumpir una explicación."
+      ],
+      "callout": {
+        "label": "Regalos sin caos",
+        "text": "Designa un cesto o mesa auxiliar en la entrada para dejar los regalos al llegar; abrirlos todos juntos en los últimos 15 minutos o después de la tarta evita papeles rotos por el suelo durante los juegos."
+      }
+    },
+    {
+      "id": "donde-colocar-la-pinata",
+      "heading": "Por qué la piñata siempre debe ir en el último tramo",
+      "level": 2,
+      "paragraphs": [
+        "Algunas familias cuelgan la piñata a mitad de tarde, antes de la merienda, y descubren enseguida el problema: una vez que caen 1,5 kg de caramelos al suelo, los niños se llenan los bolsillos de azúcar, dejan de prestar atención a cualquier juego posterior y no prueban los sándwiches de la merienda.",
+        "Colocar la piñata a falta de 25 o 30 minutos para terminar convierte la rotura en el gran cierre de la fiesta. Además, los caramelos recogidos pasan directamente del suelo a las bolsas de recuerdo de cada invitado, listas para llevar a casa cuando llegan sus padres."
+      ],
+      "bullets": [
+        "Ten las bolsas de recuerdo ya marcadas con el nombre de cada niño antes de romper la piñata.",
+        "Si hace frío o anochece pronto en exterior, adelanta la piñata 15 minutos para tener luz natural."
+      ]
+    },
+    {
+      "id": "checklist-45-minutos-antes",
+      "heading": "Qué debe estar listo 45 minutos antes de abrir la puerta",
+      "level": 2,
+      "paragraphs": [
+        "La clave para disfrutar del cumpleaños de tu hijo sin ir corriendo toda la tarde es completar la logística pesada antes de que suene el timbre. Cuarenta y cinco minutos antes deberías tener colgado el arco de globos y la piñata (o al menos la cuerda pasada), la mesa dulce montada con vajilla y salado, la música de fondo en marcha y las cajas de juegos ordenadas por turnos en una habitación o rincón."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué hago si los niños terminan la merienda en 10 minutos en vez de 30?",
+      "answer": "Es muy normal entre los 4 y 7 años. Ten preparado un juego tranquilo corto (como 'Simón dice' o adivinanzas musicales) para cubrir esos 15 minutos extra antes de la siguiente fase."
+    },
+    {
+      "question": "¿Conviene abrir los regalos delante de todos los invitados?",
+      "answer": "Con menos de 10 invitados funciona bien justo después de la tarta; con 15 o 20 niños suele llevar demasiado tiempo y aburre al resto, por lo que es mejor agradecerlos al llegar y abrirlos con calma después."
+    },
+    {
+      "question": "¿Cuándo sacar la tarta en una fiesta de tarde?",
+      "answer": "Alrededor de dos horas después del inicio (sobre las 19:00 si empezaste a las 17:00), cuando ya han hecho la merienda salada y han jugado de nuevo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-decoracion-cumpleanos-tematicos",
+    "mejores-kits-cumpleanos-dinosaurios-safari",
+    "kit-decoracion-cumpleanos-meri-meri-dinosaur-kingdom",
+    "kit-cumpleanos-ginger-ray-teddy-bear-picnic",
+    "mejores-maquinas-burbujas-algodon-palomitas-fiestas"
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": 208,
+  "slug": "receta-liquido-burbujas-gigantes-casero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-animacion-maquinas-fiesta",
+  "title": "Receta de Líquido de Burbujas Resistentes y Cómo Evitar Resbalones",
+  "metaDescription": "Guía práctica paso a paso sobre receta liquido pompas de jabon resistentes: cantidades reales, trucos seguros por edades, tabla útil y recomendación en Amazon.",
+  "primaryKeyword": "receta liquido pompas de jabon resistentes",
+  "secondaryKeywords": [
+    "receta liquido pompas",
+    "gazillion solución 2l",
+    "cumpleanos infantil",
+    "guia paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa sobre receta liquido pompas de jabon resistentes basada en tendencias de búsqueda en español",
+  "amazonBrandsModels": [
+    "Gazillion Solución 2L"
+  ],
+  "partySpecBadge": {
+    "recommendedAges": "2 a 10 años",
+    "capacityOrPieces": "2 a 4 litros de solución (tarde completa)",
+    "materialOrFormat": "Agua + lavavajillas concentrado + glicerina o maicena",
+    "assemblyTime": "10 minutos (+ reposo ideal 2 horas)",
+    "safetyStandard": "Usar siempre sobre césped o tierra; evitar suelo liso resbaladizo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer líquido casero de burbujas gigantes que no exploten al segundo, mezcla 1 litro de agua (destilada o baja en cal) con 100 ml de lavavajillas concentrado de buena calidad y 30 ml de glicerina líquida (o 2 cucharadas rasas de maicena y 1 cucharadita de levadura química). Remueve despacio sin hacer espuma y deja reposar la mezcla al menos dos horas antes de la fiesta; si usas máquina automática, es preferible comprar solución comercial como Gazillion 2L para no obstruir los conductos.",
+  "products": [
+    {
+      "name": "Gazillion Solución 2L",
+      "badge": "Ideal para máquinas",
+      "bestFor": "Rellenar máquinas de burbujas eléctricas y pomperos sin atascos",
+      "category": "Solución de burbujas lista para usar",
+      "capacitySpec": "Garrafa de 2 litros con tapón vertedor",
+      "ageSpec": "2 años en adelante",
+      "priceRange": "9 € – 14 €",
+      "keySpecs": [
+        "Fórmula no tóxica sin manchas en la mayoría de tejidos",
+        "Fluidez calibrada para bombas y ruedas de máquinas automáticas",
+        "Incluye varita de 7 anillos en el tapón o cuello según edición",
+        "Rinde para 60–90 minutos de funcionamiento en máquina mediana"
+      ],
+      "pros": [
+        "No obstruye los tubos internos ni deja residuos pegajosos en el motor",
+        "Produce pompas brillantes de forma inmediata sin tiempo de reposo"
+      ],
+      "cons": [
+        "Para varitas gigantes de cuerda de 1 metro funciona mejor la receta casera con polímero/maicena"
+      ],
+      "analysis": "Aunque la receta casera es fantástica y muy barata para cubos con varitas manuales o cuerdas gigantes, meter mezclas con azúcar o maicena dentro de una máquina eléctrica acaba atascando las mangueras internas. Para máquinas como Gazillion Tornado o pistolas automáticas, una garrafa de 2 litros de Gazillion garantiza el flujo perfecto y evita averías.",
+      "queryES": "Gazillion Solucion Burbujas 2L",
+      "queryUS": "Gazillion Bubbles 2 Liter Solution"
+    }
+  ],
+  "sections": [
+    {
+      "id": "receta-exacta-pompas-resistentes",
+      "heading": "Receta casera paso a paso (con glicerina o con maicena)",
+      "level": 2,
+      "paragraphs": [
+        "El agua corriente del grifo en zonas con mucha cal debilita la película de jabón y hace que las burbujas exploten nada más salir del aro. Si puedes, usa agua destilada de plancha o agua mineral blanda.",
+        "Mezcla los ingredientes en un cubo ancho siguiendo este orden para evitar formar espuma en la superficie:"
+      ],
+      "bullets": [
+        "1 litro de agua destilada o blanda a temperatura ambiente.",
+        "100 ml de lavavajillas líquido concentrado (tipo Fairy funciona especialmente bien).",
+        "30 ml de glicerina líquida de farmacia (o 2 cucharadas de azúcar glas + 2 cucharadas rasas de maicena si buscas pompas gigantes con cuerda).",
+        "Remueve suavemente en círculos lentos y deja reposar entre 2 y 12 horas tapado."
+      ]
+    },
+    {
+      "id": "comparativa-recetas-segun-uso",
+      "heading": "Qué fórmula usar según el tipo de juego o máquina",
+      "level": 2,
+      "paragraphs": [
+        "No todas las mezclas sirven para todo. Usa esta tabla para elegir la receta exacta según cómo vayan a jugar los niños:"
+      ],
+      "table": {
+        "caption": "Fórmula recomendada según herramienta de burbujas",
+        "headers": [
+          "Formato",
+          "Mejor líquido",
+          "Ingrediente clave",
+          "Apto para máquina"
+        ],
+        "rows": [
+          [
+            "Pomperos pequeños / varitas",
+            "Casero con glicerina",
+            "Glicerina (evita evaporación)",
+            "Solo si está muy filtrado"
+          ],
+          [
+            "Cuerdas gigantes de 1 metro",
+            "Casero con maicena + levadura",
+            "Maicena (da elasticidad)",
+            "No (atasca tubos)"
+          ],
+          [
+            "Máquina automática / pistola",
+            "Solución comercial (Gazillion)",
+            "Polímeros líquidos limpios",
+            "Sí (100 % seguro)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-evitar-resbalones-en-fiesta",
+      "heading": "Cómo evitar resbalones y caídas en el patio o jardín",
+      "level": 2,
+      "paragraphs": [
+        "Cuando diez niños persiguen burbujas durante veinte minutos, el líquido que cae al suelo crea una película invisible extremadamente resbaladiza sobre gres, terrazo, tarima o cemento pulido.",
+        "Coloca siempre la zona de burbujas sobre césped natural, tierra o arena de parque. Si solo tienes un patio de baldosas, extiende dos toallas viejas o alfombras antideslizantes justo debajo de la mesa donde mojan las varitas y limita la actividad a tandas cortas de diez minutos."
+      ],
+      "callout": {
+        "label": "Seguridad ocular",
+        "text": "Ten una botella de agua limpia y un paquete de toallitas cerca por si a algún niño pequeño le cae espuma de jabón en los ojos al intentar atrapar una pompa."
+      }
+    },
+    {
+      "id": "varita-gigante-casera-en-2-minutos",
+      "heading": "Cómo hacer una varita de burbujas gigantes con dos palos y cuerda",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta comprar varitas gigantes caras: ata los extremos de una cuerda de algodón absorbente de 120 cm a la punta de dos palos de madera o varillas de 50 cm formando un triángulo (añade una arandela o tuerca pequeña en el tramo inferior de la cuerda para que haga peso y se abra sola al levantar los brazos).",
+        "Sumerge la cuerda cerrada en el cubo con la receta de maicena, levántala despacio y camina hacia atrás suavemente para sacar túneles de jabón de más de un metro."
+      ]
+    },
+    {
+      "id": "truco-del-reposo-y-limpieza",
+      "heading": "Por qué mejora la mezcla al día siguiente",
+      "level": 2,
+      "paragraphs": [
+        "Preparar el líquido casero la noche anterior marca una diferencia enorme: las moléculas de tensioactivo y la glicerina o maicena se hidratan por completo y desaparecen las microburbujas de aire que rompen la película. Antes de usarlo, retira con una cuchara cualquier resto de espuma superficial.",
+        "Cuando termines la sesión de burbujas en un patio embaldosado, pasa la manguera o un cubo de agua limpia con un poco de vinagre blanco para arrastrar los restos de jabón y devolver el agarre normal al pavimento antes de que los niños vuelvan a correr."
+      ],
+      "bullets": [
+        "No agites la garrafa con fuerza antes de servir en los platos: vierte despacio por la pared del recipiente.",
+        "En días de mucho viento, colócate de espaldas a la brisa para que las pompas salgan solas sin romper la cuerda.",
+        "Guarda los sobrantes en un lugar fresco lejos del sol directo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar jabón de manos o gel de ducha en lugar de lavavajillas?",
+      "answer": "No funciona igual de bien: los geles de ducha llevan cremas hidratantes y aceites que rompen la tensión superficial y producen burbujas débiles. Usa siempre lavavajillas concentrado."
+    },
+    {
+      "question": "¿El líquido casero con lavavajillas mancha la ropa de cumpleaños?",
+      "answer": "El lavavajillas y la glicerina salen fácilmente en el lavado normal. Si haces la versión con azúcar o maicena puede dejar ligeros cercos blanquecinos que también desaparecen al lavar la prenda."
+    },
+    {
+      "question": "¿Cuánto dura guardado el líquido casero si sobra?",
+      "answer": "La mezcla con agua, lavavajillas y glicerina aguanta semanas en una garrafa cerrada; en cambio, la que lleva maicena conviene usarla en 24–48 horas porque puede fermentar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-burbujas-algodon-palomitas-fiestas",
+    "mejores-kits-pintacaras-manualidades-cumpleanos",
+    "snazaroo-kit-pintacaras-ultimate-party",
+    "gazillion-tornado-maquina-burbujas",
+    "mejores-bolsas-cumpleanos-infantiles-regalos"
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": 123,
+  "slug": "proporcion-ideal-juguetes-vs-dulces-pinata",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rellenos-pinata-juguetes-premios",
+  "title": "Proporción Ideal entre Mini Juguetes y Dulces Según la Edad",
+  "metaDescription": "Guía práctica paso a paso sobre proporcion juguetes y caramelos en pinata: cantidades reales, trucos seguros por edades, tabla útil y recomendación en Amazon.",
+  "primaryKeyword": "proporcion juguetes y caramelos en pinata",
+  "secondaryKeywords": [
+    "proporcion juguetes y",
+    "joyin lote 150 juguetes",
+    "cumpleanos infantil",
+    "guia paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa sobre proporcion juguetes y caramelos en pinata basada en tendencias de búsqueda en español",
+  "amazonBrandsModels": [
+    "JOYIN Lote 150 Juguetes"
+  ],
+  "partySpecBadge": {
+    "recommendedAges": "2 a 12 años (reparto adaptado por tramo)",
+    "capacityOrPieces": "8 a 12 piezas totales por niño (peso total máx. 1,5–1,8 kg)",
+    "materialOrFormat": "Mezcla equilibrada de dulces blandos/envueltos y mini premios sin aristas",
+    "safetyStandard": "Sin piezas pequeñas (<3 cm) en menores de 3 años"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La proporción ideal para rellenar una piñata infantil estándar (de 5 a 8 años) es 60 % mini juguetes y detalles ligeros frente a 40 % dulces envueltos, calculando entre 8 y 10 piezas en total por invitado. En niños de 2 a 4 años conviene subir al 80 % juguetes grandes y seguros (y 20 % snacks blandos como gusanitos o nubes), mientras que de 9 a 12 años funciona mejor invertir a 40 % premios útiles (fidgets, chapas, gomas) y 60 % golosinas variadas.",
+  "products": [
+    {
+      "name": "JOYIN Lote 150 Juguetes",
+      "badge": "Base recomendada",
+      "bestFor": "Cubrir la parte no dulce de piñatas de 15 a 25 niños sin repetir apenas",
+      "category": "Surtido de mini juguetes para piñata",
+      "capacitySpec": "150 piezas variadas ligeras",
+      "ageSpec": "4 a 10 años",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "150 juguetes pequeños: muelles arcoíris, peonzas, pulseras slap, pegatinas y sellos",
+        "Peso muy ligero que evita sobrecargar la anilla de la piñata",
+        "Variedad amplia para que cada niño consiga 5 o 6 juguetes distintos",
+        "Cumple normativa europea de seguridad para mayores de 3 años"
+      ],
+      "pros": [
+        "Reduce muchísimo el azúcar total de la fiesta sin perder emoción",
+        "Cunde para piñata y también para completar bolsas de recuerdo"
+      ],
+      "cons": [
+        "Algunas piezas pequeñas no son aptas si asisten bebés menores de 3 años"
+      ],
+      "analysis": "Cuando quieres evitar una piñata cargada únicamente de azúcar pero no tienes tiempo de ir comprando veinte bolsas sueltas en distintos sitios, el lote de 150 juguetes de JOYIN resuelve toda la parte lúdica de golpe. Al pesar muy poco por unidad (muelles plásticos, pulseras flexibles, mini coches o pelotas ligeras), puedes meter 70 u 80 juguetes dentro de una piñata estándar sin acercarte al límite de peso del cartón, completando el volumen con unos 500 gramos de caramelos y bolsitas de gominolas.",
+      "queryES": "JOYIN Lote 150 Juguetes Pinata",
+      "queryUS": "JOYIN 150 Pcs Pinata Filler Toys"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-equilibrio-juguetes-dulces",
+      "heading": "Por qué mezclar juguetes y dulces mejora la piñata (y ahorra peso)",
+      "level": 2,
+      "paragraphs": [
+        "Llenar una piñata únicamente con caramelos duros tiene dos inconvenientes claros: por un lado, 1,5 kg de caramelos sueltos supone una montaña enorme de azúcar para los niños (algo que muchos padres prefieren moderar); por otro, el peso concentrado hace que la piñata caiga al suelo hecha un bloque antes de repartirse.",
+        "Al introducir un 50–60 % de juguetes ligeros (como pulseras enrollables, tatuajes temporales, pegatinas, peonzas o muelles), ganas volumen visual con muy pocos gramos, amortiguas los golpes y haces que los niños sigan jugando con su botín días después del cumpleaños."
+      ]
+    },
+    {
+      "id": "tabla-proporciones-exactas-por-edad",
+      "heading": "Proporción exacta de juguetes vs dulces según la edad de los invitados",
+      "level": 2,
+      "paragraphs": [
+        "No tiene sentido poner los mismos premios para niños de guardería que para preadolescentes de 11 años. Ajusta el porcentaje y el tipo de artículo siguiendo esta tabla:"
+      ],
+      "table": {
+        "caption": "Guía de proporciones juguete / dulce por franja de edad",
+        "headers": [
+          "Franja de edad",
+          "% Juguetes / Detalles",
+          "% Dulces / Snacks",
+          "Piezas totales por niño",
+          "Qué priorizar"
+        ],
+        "rows": [
+          [
+            "2 a 4 años",
+            "80 %",
+            "20 %",
+            "6 a 8 uds",
+            "Pegatinas grandes, mini pelotas blandas, gusanitos de maíz"
+          ],
+          [
+            "5 a 8 años",
+            "60 %",
+            "40 %",
+            "8 a 10 uds",
+            "Muelles, sellos, tatuajes, Chupa Chups, mini bolsas gominolas"
+          ],
+          [
+            "9 a 12 años",
+            "40 %",
+            "60 %",
+            "10 a 12 uds",
+            "Fidget toys, chapas, llaveros, caramelos ácidos y chocolates"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calculo-real-para-15-o-20-ninos",
+      "heading": "Ejemplo práctico: qué comprar para una piñata de 15 niños",
+      "level": 2,
+      "paragraphs": [
+        "Para un cumpleaños estándar de 15 niños de 6 años, necesitas unas 135 a 150 piezas en total (calculando 9 o 10 por invitado). Eso equivale en peso real a aproximadamente 1,2–1,4 kg combinados, una carga muy cómoda para cualquier piñata mediana.",
+        "Un reparto equilibrado que nunca falla sería: 75 juguetes ligeros variados (medio lote JOYIN), 30 caramelos con palo o chocolatinas envueltas, 30 bolsitas individuales mini de gominolas o nubes y un puñado de confeti de papel para dar volumen."
+      ],
+      "bullets": [
+        "Peso aproximado de los 75 juguetes ligeros: ~350 g.",
+        "Peso aproximado de los 60 dulces variados: ~850 g.",
+        "Peso total dentro de la piñata: ~1,2 kg (cero riesgo de rotura de anilla)."
+      ],
+      "callout": {
+        "label": "Truco antifrustración",
+        "text": "Reserva siempre 15 o 20 piezas aparte en un cuenco: si algún niño pequeño se queda rezagado y recoge muy poco del suelo, puedes completar su bolsita discretamente."
+      }
+    },
+    {
+      "id": "juguetes-que-se-rompen-al-caer",
+      "heading": "Qué juguetes y dulces NO debes meter en una piñata de golpear",
+      "level": 2,
+      "paragraphs": [
+        "Recuerda que la piñata va a recibir palazos antes de abrirse y caerá desde más de un metro de altura. Evita gafas de plástico rígido fino, pomperos mal cerrados (si se abren por los golpes empapan todo el interior de jabón), lápices con punta afilada o huevos de chocolate sin protección.",
+        "Si quieres incluir pomperos o botes pequeños de plastilina, colócalos en las bolsitas de recuerdo de despedida o envuélvelos con un poco de cinta adhesiva en el tapón."
+      ]
+    },
+    {
+      "id": "alergias-y-alternativas-sin-azucar",
+      "heading": "Cómo adaptar el reparto si hay alergias alimentarias en el grupo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando en la clase hay algún niño con alergia a frutos secos, leche o huevo, subir la proporción de juguetes al 75 % facilita muchísimo el control. Para el 25 % dulce restante, elige gominolas sin gluten ni lácteos en bolsita cerrada individualmente (donde se vea claro el ingrediente) o caramelos duros frutales clásicos.",
+        "Evita bombones o chocolatinas sueltas sin etiquetado individual claro cuando haya alérgicos en la fiesta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas piezas totales hay que meter por cada niño invitado?",
+      "answer": "Lo ideal es calcular entre 8 y 12 piezas totales por niño sumando juguetes y caramelos, para que cada invitado llene una bolsa pequeña con variedad."
+    },
+    {
+      "question": "¿Es mejor meter las golosinas sueltas o en mini bolsitas?",
+      "answer": "Siempre envueltas de fábrica o en mini bolsitas individuales cerradas. Si caen al césped o al suelo del parque sin envoltorio se ensucian y no se pueden comer."
+    },
+    {
+      "question": "¿Qué hago si hay bebés de 2 años y niños de 7 en la misma piñata?",
+      "answer": "Elige juguetes de tamaño superior a 4 cm (como pulseras enrollables, pelotas blandas o mini coches de una pieza) y evita canicas, anillos diminutos o caramelos duros pequeños."
+    },
+    {
+      "question": "¿Cuánto dinero cuesta rellenar bien una piñata para 15 niños?",
+      "answer": "Combinando medio lote de juguetes variados y un par de bolsas de dulces envueltos suele costar entre 18 € y 28 € en total."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-juguetes-relleno-pinata-cumpleanos",
+    "mejores-dulces-golosinas-rellenar-pinatas",
+    "play-doh-party-bag-pack-15-mini-botes",
+    "joyin-lote-150-juguetes-relleno-pinata",
+    "mejores-maquinas-burbujas-algodon-palomitas-fiestas"
+  ]
+}

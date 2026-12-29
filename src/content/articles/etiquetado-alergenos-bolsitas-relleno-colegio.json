@@ -1,0 +1,175 @@
+{
+  "id": 315,
+  "slug": "etiquetado-alergenos-bolsitas-relleno-colegio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rellenos-pinata-juguetes-premios",
+  "title": "Cómo Etiquetar Alérgenos en los Detalles del Cumpleaños Escolar",
+  "metaDescription": "Guía práctica paso a paso sobre etiquetar alergenos chuches cumpleanos colegio: cantidades reales, trucos seguros por edades, tabla útil y recomendación en Am",
+  "primaryKeyword": "etiquetar alergenos chuches cumpleanos colegio",
+  "secondaryKeywords": [
+    "etiquetar alergenos chuches",
+    "fini fiesta mix sin gluten",
+    "cumpleanos infantil",
+    "guia paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa sobre etiquetar alergenos chuches cumpleanos colegio basada en tendencias de búsqueda en español",
+  "amazonBrandsModels": [
+    "Fini Fiesta Mix Sin Gluten"
+  ],
+  "partySpecBadge": {
+    "recommendedAges": "3 a 12 años (entorno escolar)",
+    "capacityOrPieces": "20 a 30 bolsitas etiquetadas",
+    "materialOrFormat": "Golosinas envueltas individualmente + pegatina de alérgenos",
+    "assemblyTime": "20 minutos de preparación y revisión",
+    "safetyStandard": "Envase original sellado y lista clara de los 14 alérgenos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-26",
+  "publishedAt": "2027-04-26",
+  "updatedAt": "2027-04-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para etiquetar correctamente los alérgenos en las bolsitas de cumpleaños del colegio, mete únicamente golosinas con envoltorio individual de fábrica (nunca a granel), pega en cada bolsa una etiqueta visible indicando los alérgenos presentes o ausentes (por ejemplo: 'Sin gluten, sin lactosa, sin frutos secos; puede contener trazas de...') y conserva una foto de las tablas de ingredientes originales para enviarla por el grupo de familias o entregarla al tutor.",
+  "products": [
+    {
+      "name": "Fini Fiesta Mix Sin Gluten",
+      "badge": "Etiquetado claro",
+      "bestFor": "Preparar bolsas escolares seguras frente a celiaquía con piezas envueltas individualmente",
+      "category": "Surtido de golosinas sin gluten",
+      "capacitySpec": "Bolsa de 500 g a 1 kg con piezas envueltas",
+      "ageSpec": "Desde 4 años",
+      "priceRange": "8 € – 14 €",
+      "keySpecs": [
+        "Certificado sin gluten claramente indicado en el envase",
+        "Caramelos, nubes y gominolas en envoltorio individual higiénico",
+        "Fácil de repartir sin contaminación cruzada con manos o mesas"
+      ],
+      "pros": [
+        "Tranquilidad total para familias con niños celíacos",
+        "Al venir cada pieza envuelta, no hay riesgo de contacto con migas de otros productos"
+      ],
+      "cons": [
+        "Algunas piezas concretas pueden llevar gelatina o colorantes específicos (revisar si hay dietas halal/veganas)"
+      ],
+      "analysis": "Cuando preparas 25 bolsitas para llevar a clase, el mayor peligro no es solo el gluten o los frutos secos del propio caramelo, sino comprar chuches a granel sin etiqueta donde se mezclan harinas o trazas de frutos secos de la tienda. El Fiesta Mix Sin Gluten de Fini viene sellado de fábrica con cada unidad envuelta por separado, lo que facilita muchísimo cumplir las normas de higiene escolar y garantizar que todos los niños disfruten del mismo surtido.",
+      "queryES": "Fini Fiesta Mix Sin Gluten",
+      "queryUS": "Fini Gluten Free Candy Mix"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-exigen-etiquetado-en-colegios",
+      "heading": "Por qué los colegios prohíben bolsas sin etiqueta y chuches a granel",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de colegios infantiles y de primaria, los profesores no pueden asumir el riesgo de repartir caramelos sueltos cuya procedencia desconocen. Una simple gominola comprada a granel puede contener gluten (trigo como espesante o antiapelmazante), proteína de leche o trazas de cacahuete y avellana.",
+        "Cuando entregas las bolsitas cerradas con una etiqueta clara en el exterior y usando productos en su envase individual original, el tutor puede repartirlas con tranquilidad al final de la jornada para que cada familia decida en casa."
+      ]
+    },
+    {
+      "id": "que-alergenos-revisar-siempre",
+      "heading": "Los 5 alérgenos más frecuentes en golosinas y snacks infantiles",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar el relleno para las 25 bolsas de clase, pregunta al tutor o en el grupo de padres si hay algún caso diagnosticado en el aula. Aun así, conviene revisar siempre cinco ingredientes ocultos muy habituales en chucherías y bollos:"
+      ],
+      "table": {
+        "caption": "Alérgenos habituales en bolsas de cumpleaños y dónde se esconden",
+        "headers": [
+          "Alérgeno",
+          "Dónde suele esconderse",
+          "Alternativa segura recomendada"
+        ],
+        "rows": [
+          [
+            "Gluten (trigo)",
+            "Regalices, gominolas ácidas, galletas, lacasitos/chocolates",
+            "Gominolas certificadas Sin Gluten, nubes, patatas fritas lisas"
+          ],
+          [
+            "Leche / Lactosa",
+            "Chocolatinas, caramelos de nata, algunos snacks de queso",
+            "Caramelos de fruta, gominolas de zumo, gusanitos de maíz sin queso"
+          ],
+          [
+            "Frutos secos / Cacahuete",
+            "Bombones, chocolatinas con oblea, barritas",
+            "Evitar chocolate en el cole; usar frutas secas libres o detalles no comestibles"
+          ],
+          [
+            "Huevo",
+            "Bizcochos envasados, merengues, algunas nubes artesanales",
+            "Nubes industriales sin huevo (revisar etiqueta)"
+          ],
+          [
+            "Soja",
+            "Lecitina de soja en casi todo el chocolate comercial",
+            "Gominolas de fruta o detalles de papelería"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-redactar-la-etiqueta-perfecta",
+      "heading": "Modelo de etiqueta clara para pegar en cada bolsita",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas imprimir diez folios con el código de barras de cada caramelo. Basta una pegatina blanca adhesiva de 5 x 3 cm pegada en el cierre de cada bolsa con la lista exacta de marcas incluidas y el aviso de alérgenos.",
+        "Por ejemplo: '¡Feliz Cumple de Mateo! Contiene: Gusanitos de maíz (sin gluten, sin lactosa), Gominolas Fini (sin gluten) y 1 lápiz + pegatinas. Puede contener trazas de: ninguno declarado según envase original'. Haz una foto a la parte trasera de las bolsas grandes que compraste por si algún padre quiere consultar la lista completa de aditivos."
+      ],
+      "bullets": [
+        "Usa bolsas transparentes de celofán o papel con pegatina de cierre para que se vea que nadie las ha abierto.",
+        "Si preparas 2 o 3 bolsas especiales para niños alérgicos, ponles una pegatina de otro color con su nombre escrito en grande.",
+        "Incluye siempre algún detalle no comestible (pegatinas, goma de borrar, pompero) para que la bolsa sea vistosa sin depender de tanto dulce."
+      ]
+    },
+    {
+      "id": "higiene-y-contaminacion-cruzada-en-casa",
+      "heading": "Cómo montar las bolsas en casa sin contaminación cruzada",
+      "level": 2,
+      "paragraphs": [
+        "Si en la clase hay un niño con alergia severa (por ejemplo, anafilaxia a frutos secos o proteína de leche), prepara primero su bolsa especial sobre una mesa recién limpiada y con las manos lavadas, antes de abrir paquetes con chocolate o galletas para el resto.",
+        "No desembales nunca las chocolatinas ni cortes los envoltorios: mantén cada unidad sellada de fábrica dentro de la bolsa de cumpleaños."
+      ],
+      "callout": {
+        "label": "Alternativa sin comida",
+        "text": "Muchos colegios agradecen bolsas 100 % sin alimentos: un mini bote de plastilina, una libreta, unas ceras y pegatinas eliminan cualquier riesgo de alergia."
+      }
+    },
+    {
+      "id": "checklist-final-antes-de-entregar-al-profe",
+      "heading": "Checklist rápido antes de llevar las bolsas al colegio",
+      "level": 2,
+      "paragraphs": [
+        "Confirma la víspera con el profesor si permiten repartir comida en el aula o si prefieren entregarlas a la salida en la mochila. Mete todas las bolsas en una caja rígida etiquetada con el nombre de tu hijo y la clase, y deja las bolsas especiales de alergias en la parte superior para que el tutor las identifique al instante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo incluir caramelos duros o chicles en bolsas para niños de 3 a 5 años?",
+      "answer": "No es recomendable en Educación Infantil por riesgo de atragantamiento. Para esa edad es mejor usar gusanitos de maíz blandos, gominolas blandas o detalles de papelería."
+    },
+    {
+      "question": "¿Qué hago si un niño tiene alergia múltiple muy compleja?",
+      "answer": "Habla directamente con su madre o padre unos días antes: te indicarán qué marca exacta de snack o dulce puede tomar con seguridad y agradecerán muchísimo el gesto."
+    },
+    {
+      "question": "¿Sirven las bolsas sin gluten para niños con intolerancia a la lactosa?",
+      "answer": "Muchas gominolas sin gluten tampoco llevan leche, pero no es automático (por ejemplo, caramelos de crema o chocolates sin gluten sí llevan lactosa). Revisa siempre ambos apartados en la etiqueta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-juguetes-relleno-pinata-cumpleanos",
+    "mejores-dulces-golosinas-rellenar-pinatas",
+    "play-doh-party-bag-pack-15-mini-botes",
+    "joyin-lote-150-juguetes-relleno-pinata",
+    "mejores-maquinas-burbujas-algodon-palomitas-fiestas"
+  ]
+}

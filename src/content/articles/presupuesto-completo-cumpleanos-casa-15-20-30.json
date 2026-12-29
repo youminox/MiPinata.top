@@ -1,0 +1,193 @@
+{
+  "id": 317,
+  "slug": "presupuesto-completo-cumpleanos-casa-15-20-30",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-tematicos-cumpleanos",
+  "title": "Presupuesto Real de un Cumpleaños Infantil en Casa (15, 20 y 30)",
+  "metaDescription": "Guía práctica paso a paso sobre cuanto cuesta organizar cumpleanos infantil casa: cantidades reales, trucos seguros por edades, tabla útil y recomendación en ",
+  "primaryKeyword": "cuanto cuesta organizar cumpleanos infantil casa",
+  "secondaryKeywords": [
+    "cuanto cuesta organizar",
+    "blue panda pack 24 invitados",
+    "cumpleanos infantil",
+    "guia paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa sobre cuanto cuesta organizar cumpleanos infantil casa basada en tendencias de búsqueda en español",
+  "amazonBrandsModels": [
+    "Blue Panda Pack 24 Invitados"
+  ],
+  "partySpecBadge": {
+    "recommendedAges": "3 a 11 años",
+    "capacityOrPieces": "Escenarios reales de 15, 20 y 30 asistentes",
+    "materialOrFormat": "Vajilla, decoración, piñata, merienda, tarta y recuerdos",
+    "assemblyTime": "Planificación con 10 días de antelación",
+    "safetyStandard": "Control de costes sin recortar en calidad alimentaria ni seguridad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-27",
+  "publishedAt": "2027-04-27",
+  "updatedAt": "2027-04-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Organizar un cumpleaños infantil en casa cuesta de media entre 95 € y 125 € para 15 invitados, entre 125 € y 165 € para 20 invitados, y entre 180 € y 235 € para 30 asistentes (incluyendo merienda, tarta casera o de obrador, vajilla desechable, arco de globos, piñata con relleno y bolsas de recuerdos). El mayor ahorro frente a un parque de bolas (donde 20 niños superan fácilmente los 320 €) está en comprar packs cerrados de vajilla y preparar en casa la merienda salada.",
+  "products": [
+    {
+      "name": "Blue Panda Pack 24 Invitados",
+      "badge": "Control de presupuesto",
+      "bestFor": "Cubrir platos grandes, pequeños, vasos y servilletas de 15 a 24 personas por menos de 21 €",
+      "category": "Pack completo de vajilla temática",
+      "capacitySpec": "144 piezas para 24 personas",
+      "ageSpec": "Todas las edades",
+      "priceRange": "16 € – 21 €",
+      "keySpecs": [
+        "Resuelve todo el menaje de mesa por unos 0,80 € por invitado",
+        "Incluye platos de merienda y de tarta coordinados",
+        "Evita compras sueltas que disparan la factura en papelerías"
+      ],
+      "pros": [
+        "Precio cerrado predecible sin sorpresas en caja",
+        "Sobra margen para algún padre o hermano imprevisto"
+      ],
+      "cons": [
+        "Si son 30 asistentes necesitarás complementar con un pack pequeño extra"
+      ],
+      "analysis": "Cuando sumas platos, vasos, servilletas y mantel comprados por separado en tiendas físicas, es facilísimo gastarse 35 o 40 € casi sin darse cuenta. Usar un pack cerrado como el Blue Panda de 24 invitados fija esa partida en unos 18 € y te deja margen en el presupuesto para invertir en una buena tarta o en el relleno de la piñata.",
+      "queryES": "Blue Panda Pack 24 Invitados Vajilla",
+      "queryUS": "Blue Panda 24 Guests Party Pack"
+    }
+  ],
+  "sections": [
+    {
+      "id": "desglose-completo-15-20-30-invitados",
+      "heading": "Desglose real por partidas: 15, 20 y 30 personas en casa",
+      "level": 2,
+      "paragraphs": [
+        "Para calcular un presupuesto realista no basta con contar solo los niños: en cumpleaños de 3 a 6 años suelen quedarse también los padres a tomar un café o un refresco, lo que aumenta el número real de bocas en comida y bebida.",
+        "La tabla siguiente recoge precios medios reales en España comprando en supermercado y packs de Amazon sin lujos innecesarios pero con una fiesta muy lucida:"
+      ],
+      "table": {
+        "caption": "Presupuesto real estimado de un cumpleaños en casa por número de asistentes",
+        "headers": [
+          "Partida de gasto",
+          "15 asistentes",
+          "20 asistentes",
+          "30 asistentes"
+        ],
+        "rows": [
+          [
+            "Merienda salada + fruta + bebida",
+            "32 € – 40 €",
+            "42 € – 55 €",
+            "65 € – 80 €"
+          ],
+          [
+            "Tarta (casera / supermercado / obrador)",
+            "18 € – 28 €",
+            "25 € – 35 €",
+            "35 € – 48 €"
+          ],
+          [
+            "Vajilla desechable y mantel",
+            "16 €",
+            "19 €",
+            "28 €"
+          ],
+          [
+            "Decoración (globos + guirnalda)",
+            "12 € – 15 €",
+            "14 € – 18 €",
+            "18 € – 22 €"
+          ],
+          [
+            "Piñata + relleno (1,5–2 kg)",
+            "28 €",
+            "32 €",
+            "38 €"
+          ],
+          [
+            "Bolsitas de recuerdos (opcional si hay piñata)",
+            "15 €",
+            "20 €",
+            "30 €"
+          ],
+          [
+            "TOTAL ORIENTATIVO",
+            "121 € – 142 €",
+            "152 € – 179 €",
+            "214 € – 246 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "donde-se-dispara-el-presupuesto-sin-notarlo",
+      "heading": "Las 3 partidas donde se escapa el dinero sin aportar diversión",
+      "level": 2,
+      "paragraphs": [
+        "El primer agujero del presupuesto suele ser comprar comida salada en exceso: por cada niño de 4 a 8 años sobra con 2 medias noches o 2 triángulos de sándwich, un puñado de patatas/gusanitos y un trozo de fruta o pizza. Comprar cinco bandejas de empanadas y diez bolsas de snacks acaba en sobras para toda la semana.",
+        "El segundo gasto silencioso son las tartas fondant personalizadas de 70–90 € que luego los niños apenas prueban porque prefieren un bizcocho de chocolate esponjoso. El tercero es comprar globos con helio en tienda física (2–3 € por globo inflado) en lugar de hacer un arco de aire con inflador."
+      ],
+      "bullets": [
+        "Sustituye los zumos individuales en brik (caros y a medio beber) por jarras de agua fría y limonada casera o 2 botellas grandes de zumo.",
+        "Si pones piñata, reduce el gasto de la bolsa de despedida a 1 € por niño."
+      ]
+    },
+    {
+      "id": "como-organizar-la-merienda-economica",
+      "heading": "Menú de merienda equilibrado por menos de 2,50 € por niño",
+      "level": 2,
+      "paragraphs": [
+        "Un menú que funciona siempre y cuesta poquísimo de preparar consiste en: sándwiches variados cortados en triángulos (jamón y queso, crema de cacao), dos pizzas caseras o refrigeradas cortadas en cuadrados pequeños, brochetas de fruta fresca (fresa, plátano, uva sin pepitas para mayores de 4 años) y dos boles grandes de palomitas hechas en casa o gusanitos de maíz.",
+        "Para los padres que se queden, pon un termo con café, galletas sencillas y un par de botellas de agua con gas o refrescos: cuesta menos de 10 € extra y queda de maravilla."
+      ],
+      "callout": {
+        "label": "Ahorro en tarta",
+        "text": "Un bizcocho casero de yogur y chocolate cubierto con ganache y un topper de cartulina bonito encima cuesta unos 8–10 € y gusta más a los niños que las tartas industriales."
+      }
+    },
+    {
+      "id": "comparativa-casa-vs-local-o-parque-bolas",
+      "heading": "Cuánto ahorras celebrando en casa frente a un parque de bolas",
+      "level": 2,
+      "paragraphs": [
+        "En España, la tarifa media de un centro de ocio infantil o parque de bolas oscila entre 14 € y 20 € por niño (sin contar consumiciones de padres ni tarta especial). Para 20 niños, la factura sube rápidamente a 320 € – 420 € por dos horas exactas.",
+        "Celebrando en casa por unos 150 € – 170 € ahorras más de la mitad del dinero, no tienes límite estricto de reloj para echar a nadie a los 120 minutos y puedes adaptar la merienda y la piñata a tu gusto."
+      ]
+    },
+    {
+      "id": "lista-de-compra-10-dias-antes",
+      "heading": "Cuándo comprar cada cosa para aprovechar mejores precios",
+      "level": 2,
+      "paragraphs": [
+        "Compra la piñata, la vajilla, los globos y los detalles no perecederos en Amazon con 10 o 12 días de margen para evitar envíos urgentes caros o comprar en bazares de última hora. Deja únicamente la fruta, el pan de molde, el fiambre y la tarta para el día anterior."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el gasto mínimo realista para un cumpleaños bonito en casa de 15 niños?",
+      "answer": "Haciendo la tarta en casa, comprando un pack cerrado de vajilla y centrando la diversión en una piñata con juegos caseros, puedes hacerlo perfectamente por unos 95 € – 110 €."
+    },
+    {
+      "question": "¿Cuánto calcular de bebida para 20 niños durante 3 horas?",
+      "answer": "Calcula unos 400–500 ml por niño (aproximadamente 8–10 litros en total entre agua y zumo/batido), más 3–4 litros extra si se quedan 10 adultos."
+    },
+    {
+      "question": "¿Sale más barato celebrar en un parque público que en casa?",
+      "answer": "En dinero directo cuesta prácticamente lo mismo (unos 5–10 € menos en limpieza), pero en el parque necesitas transporte en cajas y dependes del tiempo meteorológico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-decoracion-cumpleanos-tematicos",
+    "mejores-kits-cumpleanos-dinosaurios-safari",
+    "kit-decoracion-cumpleanos-meri-meri-dinosaur-kingdom",
+    "kit-cumpleanos-ginger-ray-teddy-bear-picnic",
+    "mejores-maquinas-burbujas-algodon-palomitas-fiestas"
+  ]
+}

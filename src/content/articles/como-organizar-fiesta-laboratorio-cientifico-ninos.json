@@ -1,0 +1,187 @@
+{
+  "id": 125,
+  "slug": "como-organizar-fiesta-laboratorio-cientifico-ninos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-tematicos-cumpleanos",
+  "title": "Fiesta Laboratorio Científico: 5 Experimentos Seguros en Casa",
+  "metaDescription": "Guía práctica paso a paso sobre fiesta tematica cientificos experimentos ninos: cantidades reales, trucos seguros por edades, tabla útil y recomendación en Am",
+  "primaryKeyword": "fiesta tematica cientificos experimentos ninos",
+  "secondaryKeywords": [
+    "fiesta tematica cientificos",
+    "baker ross kits científicos",
+    "cumpleanos infantil",
+    "guia paso a paso"
+  ],
+  "searchIntentSummary": "Guía informativa sobre fiesta tematica cientificos experimentos ninos basada en tendencias de búsqueda en español",
+  "amazonBrandsModels": [
+    "Baker Ross Kits Científicos"
+  ],
+  "partySpecBadge": {
+    "recommendedAges": "6 a 12 años",
+    "capacityOrPieces": "5 estaciones de 10 minutos para 8 a 16 niños",
+    "materialOrFormat": "Ingredientes de cocina (bicarbonato, vinagre, maicena) + kits de seguridad",
+    "assemblyTime": "45 minutos de preparación previa en bandejas",
+    "safetyStandard": "Sin ácidos fuertes ni llama abierta; gafas protectoras opcionales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para organizar una fiesta de laboratorio científico segura en casa prepara un circuito de 4 o 5 experimentos de 10 minutos con ingredientes domésticos no tóxicos (volcán de bicarbonato y vinagre, lámpara de lava con aceite y pastilla efervescente, fluido no newtoniano de maicena, tinta invisible con limón y slime básico), protege la mesa con un mantel impermeable PEVA y entrega a cada niño una bandeja individual de plástico con sus dosis ya medidas.",
+  "products": [
+    {
+      "name": "Baker Ross Kits Científicos",
+      "badge": "Apoyo para taller",
+      "bestFor": "Evitar medir ingredientes sueltos y dar a cada niño su propio kit de recuerdo",
+      "category": "Kits de manualidades y ciencia infantil",
+      "capacitySpec": "Packs multipack para grupos escolares o cumpleaños",
+      "ageSpec": "5 a 11 años",
+      "priceRange": "12 € – 19 €",
+      "keySpecs": [
+        "Packs pensados para fiestas con varios niños (tubos, gafas o sets de experimentos)",
+        "Materiales plásticos ligeros sin vidrio rompible",
+        "Instrucciones visuales sencillas para seguir en grupo",
+        "Sirven también como regalo de despedida dentro de la bolsa"
+      ],
+      "pros": [
+        "Ahorran tiempo de preparación comprando tubos o gafas por separado",
+        "Estética auténtica de laboratorio que entusiasma a los niños nada más llegar"
+      ],
+      "cons": [
+        "Algunos kits pequeños requieren añadir vinagre o agua de casa"
+      ],
+      "analysis": "Lo que convierte una tarde de experimentos caseros en una auténtica fiesta temática de científicos es el atrezo: ponerse unas gafas de laboratorio ligeras y trabajar con tubos de ensayo de plástico irrompible en lugar de vasos de cocina. Los multipacks de Baker Ross están diseñados justo para grupos de cumpleaños y colegios, con piezas seguras, sin vidrio y a un coste por niño muy razonable.",
+      "queryES": "Baker Ross Kits Cientificos Fiesta",
+      "queryUS": "Kids Science Party Kit Bulk"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-mesa-laboratorio-sin-manchas",
+      "heading": "Cómo montar la mesa de laboratorio sin destrozar el salón",
+      "level": 2,
+      "paragraphs": [
+        "Una fiesta de ciencia tiene éxito cuando los niños tocan, mezclan y ven burbujear cosas, pero eso significa que habrá líquidos y colorantes sobre la mesa. Cubre la mesa con un mantel impermeable grueso de PEVA y coloca debajo de cada niño una bandeja plana de plástico o un plato hondo grande de aluminio para contener los desbordamientos.",
+        "Prepara las dosis en vasitos pequeños antes de que lleguen los invitados. Si dejas una botella entera de colorante alimentario o un paquete de un kilo de maicena al alcance de diez niños de 7 años, se acabará en treinta segundos."
+      ],
+      "bullets": [
+        "Credencial de entrada: entrega a cada niño una tarjeta colgada con su nombre ('Dr. Lucas', 'Dra. Sofía').",
+        "Ropa práctica: avisa en la invitación de traer ropa cómoda o reparte camisetas blancas grandes de adulto como batas."
+      ]
+    },
+    {
+      "id": "los-5-experimentos-seguros-paso-a-paso",
+      "heading": "Los 5 experimentos estrella ordenados de menor a mayor suciedad",
+      "level": 2,
+      "paragraphs": [
+        "El orden importa muchísimo: empieza por los experimentos limpios mientras meriendan o llegan todos, y deja el fluido de maicena y los volcanes para el final, justo antes de lavarse las manos y abrir la piñata.",
+        "Aquí tienes el plan completo con ingredientes exactos para unos 10 a 12 niños:"
+      ],
+      "table": {
+        "caption": "Plan de 5 experimentos seguros para cumpleaños infantil",
+        "headers": [
+          "Experimento",
+          "Materiales por niño",
+          "Duración",
+          "Edad ideal"
+        ],
+        "rows": [
+          [
+            "1. Lámpara de lava casera",
+            "Botellita 250 ml, agua, aceite, colorante, 1/2 pastilla efervescente",
+            "10 min",
+            "5 a 12 años"
+          ],
+          [
+            "2. Arcoíris en papel absorbente",
+            "2 vasos agua, tira de papel cocina, rotuladores lavables",
+            "10 min",
+            "4 a 9 años"
+          ],
+          [
+            "3. Globo que se infla solo",
+            "Botella vacía, 50 ml vinagre, 1 cucharada bicarbonato en globo",
+            "10 min",
+            "6 a 12 años"
+          ],
+          [
+            "4. Volcán espumoso de colores",
+            "Vaso alto en bandeja, bicarbonato, jabón lavavajillas, colorante y vinagre",
+            "12 min",
+            "5 a 11 años"
+          ],
+          [
+            "5. Fluido no newtoniano (Oobleck)",
+            "Bol común con 2 partes de maicena y 1 de agua + colorante",
+            "15 min",
+            "5 a 12 años"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "guia-rapida-experimentos-clave",
+      "heading": "Trucos para que los experimentos salgan bien a la primera",
+      "level": 2,
+      "paragraphs": [
+        "En el experimento del globo que se infla solo, mete la cucharada de bicarbonato dentro del globo desinflado usando un embudo pequeño antes de empezar la fiesta. Así los niños solo tienen que encajar la boca del globo en la botella con vinagre y levantarlo para ver la reacción de CO₂ al instante.",
+        "Para el volcán espumoso, el secreto de que salga una espuma densa y lenta en lugar de un chorro rápido de agua es añadir un chorrito de jabón líquido lavavajillas al bicarbonato antes de echar el vinagre con colorante."
+      ],
+      "callout": {
+        "label": "Seguridad con efervescentes",
+        "text": "Usa pastillas efervescentes de vitamina C o bicarbonato para la lámpara de lava y recuerda a los niños que ningún experimento se bebe, aunque huela a naranja."
+      }
+    },
+    {
+      "id": "merienda-y-decoracion-tematica-economica",
+      "heading": "Ideas rápidas de merienda y decoración científica",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas gastar mucho en vajilla licenciada para que la mesa parezca un laboratorio. Sirve gelatina de colores en vasitos transparentes tipo probeta, pon uvas verdes en brochetas llamándolas 'moléculas' y llena jeringuillas grandes de cocina (sin aguja) con sirope de fresa para decorar los cupcakes.",
+        "Unos globos verdes lima, morados y negros con átomos dibujados con rotulador permanente completan el ambiente en diez minutos."
+      ]
+    },
+    {
+      "id": "recuerdo-final-y-pinata",
+      "heading": "Qué meter en las bolsas de recuerdo de una fiesta científica",
+      "level": 2,
+      "paragraphs": [
+        "La propia lámpara de lava en botellita cerrada con tapón de rosca (bien apretado con cinta aislante) es el mejor recuerdo que se pueden llevar a casa: cada vez que la agitan ven las burbujas de colores subir y bajar.",
+        "Si además haces piñata, rellénala con lupas pequeñas de plástico, gomas de borrar con forma de cohete o planeta, tatuajes temporales espaciales y caramelos efervescentes tipo pica-pica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la edad mínima recomendada para una fiesta de experimentos?",
+      "answer": "A partir de 5 o 6 años los niños ya siguen bien los turnos sin intentar beberse las mezclas. Con niños de 3 o 4 años conviene hacer solo demostraciones visuales guiadas por un adulto."
+    },
+    {
+      "question": "¿Qué hago si no tengo batas de laboratorio para todos los niños?",
+      "answer": "Compra un pack barato de camisetas blancas talla XL de adulto o usa bolsas de basura grandes recortadas por cuello y brazos pintadas como delantal protector."
+    },
+    {
+      "question": "¿El slime con bórax es seguro para fiestas infantiles?",
+      "answer": "Para grupos grandes en casa es mejor evitar el bórax en polvo y hacer fluido no newtoniano con maicena y agua, que es 100 % comestible y se limpia del suelo solo con agua tibia."
+    },
+    {
+      "question": "¿Cuánto tiempo dura el taller de los 5 experimentos?",
+      "answer": "Entre repartir material, explicar cada paso y limpiar manos entre estaciones, ocupa unos 60 minutos perfectos para el bloque central del cumpleaños."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-decoracion-cumpleanos-tematicos",
+    "mejores-kits-cumpleanos-dinosaurios-safari",
+    "kit-decoracion-cumpleanos-meri-meri-dinosaur-kingdom",
+    "kit-cumpleanos-ginger-ray-teddy-bear-picnic",
+    "mejores-maquinas-burbujas-algodon-palomitas-fiestas"
+  ]
+}
