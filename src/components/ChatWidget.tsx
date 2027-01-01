@@ -1,11 +1,34 @@
 "use client";
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
+import {
+  detectUserAmazonRegion,
+  REGION_EVENT,
+  type AmazonRegion,
+} from "@/lib/amazon";
 import { CHAT_ENDPOINT, OPEN_CHAT_EVENT } from "@/lib/chat-constants";
+
+interface ChatRecommendedProduct {
+  asin?: string | null;
+  title: string;
+  badge?: string | null;
+  reason?: string | null;
+  url: string;
+  image_url?: string | null;
+  price_display?: string | null;
+  list_price_display?: string | null;
+  savings_percentage?: number | null;
+  in_stock?: boolean | null;
+  live?: boolean;
+  region?: AmazonRegion;
+  fetched_at?: string | null;
+  article_slug?: string | null;
+}
 
 interface ChatMessage {
   role: "user" | "assistant";
   content: string;
+  recommended_products?: ChatRecommendedProduct[];
 }
 
 const DEFAULT_WELCOME =
@@ -27,9 +50,12 @@ export default function ChatWidget() {
   const [loading, setLoading] = useState(false);
   const [sessionId, setSessionId] = useState<string | null>(null);
   const [visitorId, setVisitorId] = useState<string>("mipinata-visitor");
+  const [region, setRegion] = useState<AmazonRegion>("ES");
   const bottomRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
+    setRegion(detectUserAmazonRegion());
+
     try {
       let vid = localStorage.getItem("mipinata_visitor_id");
       if (!vid) {
@@ -55,13 +81,53 @@ export default function ChatWidget() {
       setOpen(true);
       if (custom?.detail?.prompt) setInput(custom.detail.prompt);
     };
+    const onRegion = (ev: Event) => {
+      const custom = ev as CustomEvent<AmazonRegion>;
+      if (custom.detail === "ES" || custom.detail === "US") setRegion(custom.detail);
+    };
     window.addEventListener(OPEN_CHAT_EVENT, onOpenEvent);
-    return () => window.removeEventListener(OPEN_CHAT_EVENT, onOpenEvent);
+    window.addEventListener(REGION_EVENT, onRegion);
+    return () => {
+      window.removeEventListener(OPEN_CHAT_EVENT, onOpenEvent);
+      window.removeEventListener(REGION_EVENT, onRegion);
+    };
   }, []);
 
   useEffect(() => {
     bottomRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [messages, open]);
+
+  function trackChatProductClick(prod: ChatRecommendedProduct) {
+    const payload = JSON.stringify({
+      action: "track_click",
+      session_id: sessionId,
+      visitor_id: visitorId,
+      article_slug: prod.article_slug || "chat-widget",
+      article_title: prod.title,
+      category: "chat_amazon",
+      target_url: prod.url,
+      page_url: typeof window !== "undefined" ? window.location.href : "https://mipinata.top",
+    });
+
+    try {
+      if (typeof navigator !== "undefined" && typeof navigator.sendBeacon === "function") {
+        const queued = navigator.sendBeacon(
+          CHAT_ENDPOINT,
+          new Blob([payload], { type: "application/json" })
+        );
+        if (queued) return;
+      }
+    } catch {
+      // fallback below
+    }
+
+    fetch(CHAT_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: payload,
+      keepalive: true,
+    }).catch(() => {});
+  }
 
   async function sendMessage(text: string) {
     const clean = text.trim();
@@ -72,6 +138,9 @@ export default function ChatWidget() {
     setLoading(true);
 
     try {
+      const activeRegion = detectUserAmazonRegion();
+      setRegion(activeRegion);
+
       const res = await fetch(CHAT_ENDPOINT, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -80,13 +149,24 @@ export default function ChatWidget() {
           visitor_id: visitorId,
           session_id: sessionId,
           page_url: window.location.href,
+          region: activeRegion,
           message: clean,
         }),
       });
       const data = await res.json();
       if (data?.ok) {
         if (data.session_id) setSessionId(data.session_id);
-        setMessages((prev) => [...prev, { role: "assistant", content: data.reply }]);
+        const recProducts = Array.isArray(data.recommended_products)
+          ? (data.recommended_products as ChatRecommendedProduct[])
+          : [];
+        setMessages((prev) => [
+          ...prev,
+          {
+            role: "assistant",
+            content: data.reply,
+            recommended_products: recProducts,
+          },
+        ]);
         if (Array.isArray(data.suggested_options) && data.suggested_options.length > 0) {
           setSuggestions(data.suggested_options);
         }
@@ -132,14 +212,14 @@ export default function ChatWidget() {
           <span>Asesor MiPiñata IA</span>
         </button>
       ) : (
-        <div className="flex h-[520px] w-[min(92vw,390px)] flex-col overflow-hidden rounded-[1.75rem] border border-[#100d0c]/20 bg-[#ece0d8] shadow-2xl">
+        <div className="flex h-[560px] w-[min(94vw,410px)] flex-col overflow-hidden rounded-[1.75rem] border border-[#100d0c]/20 bg-[#ece0d8] shadow-2xl">
           <div className="flex items-center justify-between bg-[#100d0c] px-5 py-4 text-[#ece0d8]">
             <div>
               <p className="text-sm font-black tracking-tight text-white">
                 Asesor de Fiestas · MiPinata.top
               </p>
               <p className="text-[11px] text-[#ece0d8]/70">
-                Piñatas, cantidades de dulces y kits en Amazon
+                Piñatas, cantidades de dulces y kits en Amazon ({region})
               </p>
             </div>
             <button
@@ -154,15 +234,115 @@ export default function ChatWidget() {
 
           <div className="flex-1 space-y-3 overflow-y-auto p-4 text-sm">
             {messages.map((m, idx) => (
-              <div
-                key={idx}
-                className={`max-w-[88%] whitespace-pre-wrap rounded-2xl px-3.5 py-2.5 leading-relaxed ${
-                  m.role === "user"
-                    ? "ml-auto bg-[#c8101a] font-semibold text-white"
-                    : "bg-white text-[#100d0c] shadow-sm"
-                }`}
-              >
-                {m.content}
+              <div key={idx} className="space-y-2">
+                <div
+                  className={`max-w-[90%] whitespace-pre-wrap rounded-2xl px-3.5 py-2.5 leading-relaxed ${
+                    m.role === "user"
+                      ? "ml-auto bg-[#c8101a] font-semibold text-white"
+                      : "bg-white text-[#100d0c] shadow-sm"
+                  }`}
+                >
+                  {m.content}
+                </div>
+
+                {m.role === "assistant" &&
+                  m.recommended_products &&
+                  m.recommended_products.length > 0 && (
+                    <div className="space-y-2 pr-2">
+                      <p className="font-mono text-[10px] font-bold uppercase tracking-wider text-[#100d0c]/60">
+                        Productos recomendados en Amazon ({region === "ES" ? "España" : "USA / Latam"})
+                      </p>
+                      {m.recommended_products.map((prod, pIdx) => {
+                        const showLiveESPrice =
+                          region === "ES" &&
+                          prod.region !== "US" &&
+                          prod.live === true &&
+                          Boolean(prod.price_display);
+
+                        return (
+                          <div
+                            key={`${prod.asin || prod.title}-${pIdx}`}
+                            className="flex items-start gap-2.5 rounded-2xl border border-[#100d0c]/12 bg-white p-2.5 shadow-xs"
+                          >
+                            {prod.image_url && (
+                              <a
+                                href={prod.url}
+                                target="_blank"
+                                rel="nofollow sponsored noopener noreferrer"
+                                data-chat-tracked="1"
+                                onClick={() => trackChatProductClick(prod)}
+                                className="flex h-16 w-16 shrink-0 items-center justify-center rounded-xl border border-[#100d0c]/10 bg-white p-1.5"
+                              >
+                                <img
+                                  src={prod.image_url}
+                                  alt={prod.title}
+                                  loading="lazy"
+                                  className="max-h-full max-w-full object-contain"
+                                />
+                              </a>
+                            )}
+
+                            <div className="min-w-0 flex-1 space-y-1">
+                              {prod.badge && (
+                                <span className="inline-block rounded-full bg-[#c8101a]/12 px-2 py-0.5 font-mono text-[9px] font-bold uppercase text-[#c8101a]">
+                                  {prod.badge}
+                                </span>
+                              )}
+                              <p className="line-clamp-2 text-xs font-black leading-snug text-[#100d0c]">
+                                {prod.title}
+                              </p>
+                              {prod.reason && (
+                                <p className="line-clamp-2 text-[11px] leading-snug text-[#100d0c]/70">
+                                  {prod.reason}
+                                </p>
+                              )}
+
+                              {showLiveESPrice && (
+                                <div className="flex flex-wrap items-baseline gap-1.5 pt-0.5">
+                                  <span className="font-mono text-sm font-black text-[#100d0c]">
+                                    {prod.price_display}
+                                  </span>
+                                  {prod.list_price_display &&
+                                    prod.list_price_display !== prod.price_display && (
+                                      <span className="text-[11px] text-[#100d0c]/45 line-through">
+                                        {prod.list_price_display}
+                                      </span>
+                                    )}
+                                  {typeof prod.savings_percentage === "number" &&
+                                    prod.savings_percentage > 0 && (
+                                      <span className="rounded-full bg-emerald-600 px-1.5 py-0.5 font-mono text-[9px] font-black text-white">
+                                        -{prod.savings_percentage}%
+                                      </span>
+                                    )}
+                                  {prod.in_stock && (
+                                    <span className="font-mono text-[10px] font-bold text-emerald-700">
+                                      ✓ En stock
+                                    </span>
+                                  )}
+                                </div>
+                              )}
+
+                              <div className="pt-1">
+                                <a
+                                  href={prod.url}
+                                  target="_blank"
+                                  rel="nofollow sponsored noopener noreferrer"
+                                  data-chat-tracked="1"
+                                  onClick={() => trackChatProductClick(prod)}
+                                  className="inline-flex items-center gap-1 rounded-full bg-[#c8101a] px-3 py-1 text-[11px] font-black text-white transition-colors hover:bg-[#a90c15]"
+                                >
+                                  <span>
+                                    {showLiveESPrice ? "Ver oferta en Amazon.es" : "Ver en Amazon"}
+                                  </span>
+                                  <span aria-hidden="true">↗</span>
+                                </a>
+                              </div>
+                            </div>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  )}
               </div>
             ))}
             {loading && (

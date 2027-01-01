@@ -10,6 +10,7 @@ import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelPinataScrollFilm from "@/components/home/RavelPinataScrollFilm";
 import RavelPinataShowcaseSection from "@/components/home/RavelPinataShowcaseSection";
 import PartyPinataCalculator from "@/components/PartyPinataCalculator";
+import AmazonHomeShowcase from "@/components/AmazonHomeShowcase";
 
 export const revalidate = 86400;
 
@@ -99,6 +100,9 @@ export default function HomePage() {
 
       {/* 3. Interactive Party, Candy, Toy & Budget Calculator */}
       <PartyPinataCalculator publishedSlugs={publishedSlugs} />
+
+      {/* 3.5 Live Amazon Creators API Showcase (Top 4 Star Party & Piñata Products) */}
+      <AmazonHomeShowcase />
 
       {/* 4. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (

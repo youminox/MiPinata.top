@@ -71,6 +71,7 @@ export default function ClientEffects() {
       const target = event.target as HTMLElement | null;
       const anchor = target?.closest?.("a[href]") as HTMLAnchorElement | null;
       if (!anchor || !anchor.href) return;
+      if (anchor.dataset.chatTracked === "1") return;
       if (!isAmazonAffiliateHost(anchor.href)) return;
 
       const cleanSlug =

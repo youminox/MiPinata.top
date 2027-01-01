@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import {
+  AMAZON_TAG_ES,
   buildAmazonAffiliateUrl,
   detectUserAmazonRegion,
   getRegionLabel,
@@ -9,11 +10,13 @@ import {
   type AmazonLinkInput,
   type AmazonRegion,
 } from "@/lib/amazon";
+import { ensurePartnerTag } from "@/lib/amazon-creators-client";
 
 interface AmazonButtonProps extends AmazonLinkInput {
   label?: string;
   compact?: boolean;
   className?: string;
+  liveHrefES?: string | null;
 }
 
 export default function AmazonButton({
@@ -24,6 +27,7 @@ export default function AmazonButton({
   label,
   compact = false,
   className = "",
+  liveHrefES,
 }: AmazonButtonProps) {
   const [region, setRegion] = useState<AmazonRegion>("ES");
 
@@ -37,15 +41,20 @@ export default function AmazonButton({
     return () => window.removeEventListener(REGION_EVENT, onRegion);
   }, []);
 
-  const href = buildAmazonAffiliateUrl({ queryES, queryUS, asinES, asinUS }, region);
+  const fallbackHref = buildAmazonAffiliateUrl({ queryES, queryUS, asinES, asinUS }, region);
+  const href =
+    region === "ES" && liveHrefES
+      ? ensurePartnerTag(liveHrefES, AMAZON_TAG_ES) || fallbackHref
+      : fallbackHref;
+
   const defaultLabel =
-    region === "ES" ? "Ver precio en Amazon España" : "Ver precio en Amazon USA / Latam";
+    region === "ES" ? "Ver oferta en Amazon España" : "Ver oferta en Amazon USA / Latam";
 
   return (
     <a
       href={href}
       target="_blank"
-      rel="nofollow sponsored"
+      rel="nofollow sponsored noopener noreferrer"
       title={`Abrir en ${getRegionLabel(region)}`}
       className={`inline-flex items-center justify-center gap-2 rounded-full bg-[#c8101a] font-black text-white transition-all duration-300 hover:scale-[1.03] hover:bg-[#a90c15] ${
         compact ? "px-4 py-2 text-xs" : "min-h-[48px] px-6 py-3 text-sm sm:text-base"
